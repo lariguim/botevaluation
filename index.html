@@ -57,16 +57,17 @@
           <span class="bolinha" style="background:#ff5f56"></span>
           <span class="bolinha" style="background:#ffbd2e"></span>
           <span class="bolinha" style="background:#27c93f"></span>
-          <span class="tag">resultado de um teste real</span>
+          <span class="tag">teste real · 06/12/2026</span>
         </div>
-<pre><span class="c-cmd">$ testar meu atendimento · 63 conversas · 3 rodadas</span>
-respostas testadas       189
-acerto geral             <span class="c-bom">63,5%</span>
-nas que ele já via       <span class="c-fraco">66,0%</span>  <span class="c-fraco">(o conjunto de ajuste)</span>
-nas que ele nunca viu    <span class="c-aviso">55,6%</span>  <span class="c-fraco">← o número que vale</span>
-erro com cara de acerto  <span class="c-aviso">36,5%</span>  <span class="c-fraco">(69 de 189)</span>
-acertou nas 3 rodadas    <span class="c-aviso">28,6%</span>
-veredito                 <span class="c-aviso">não está pronto</span></pre>
+<pre><span class="c-cmd">$ testar meu atendimento · 63 conversas</span>
+conversas testadas       63
+acertos                  <span class="c-bom">16</span>  <span class="c-fraco">(25,4%)</span>
+respostas erradas        <span class="c-aviso">47</span>  <span class="c-fraco">(74,6%)</span>
+  inventou fato          <span class="c-aviso">9</span>
+  não pediu o dado       <span class="c-aviso">8</span>
+  errou cálculo          <span class="c-aviso">6</span>
+  ignorou o pedido       <span class="c-aviso">4</span>
+falhas técnicas          <span class="c-bom">0</span></pre>
         <div class="pe"><span>roda no seu computador</span><span>nada sai de lá</span></div>
       </div>
       <p style="grid-column:1 / -1;font-size:13px;color:var(--fraco);margin:-14px 0 0">
@@ -76,9 +77,9 @@ veredito                 <span class="c-aviso">não está pronto</span></pre>
 
     <div class="wrap">
       <div class="faixa">
-        <div><b>55,6%</b><span>de acerto nas conversas que ele nunca tinha visto. Nas que já conhecia, 63,5%. Essa queda de 8 pontos é o tamanho da ilusão.</span></div>
-        <div><b>36,5%</b><span>de respostas erradas com cara de certas. Errar assim é pior que travar: o cliente confia e segue.</span></div>
-        <div><b>28,6%</b><span>acertaram nas três rodadas seguidas. Se o erro fosse só azar, seria 17,2%. O erro se concentra em conversas específicas.</span></div>
+        <div><b>25,4%</b><span>de acerto no nosso próprio atendimento: 16 conversas certas de 63. Margem de 16,3 a 37,3.</span></div>
+        <div><b>47 de 63</b><span>respostas erradas. As duas falhas mais comuns foram inventar fato e não pedir o dado que faltava.</span></div>
+        <div><b>0</b><span>falhas técnicas. Todo erro veio do conteúdo da resposta, não de sistema fora do ar.</span></div>
       </div>
     </div>
   </section>
@@ -263,9 +264,9 @@ veredito                 <span class="c-aviso">não está pronto</span></pre>
     <div class="wrap">
       <p class="kicker">A prova</p>
       <h2>Um teste de verdade, com os limites escritos.</h2>
-      <p class="lede">63 conversas, cada uma testada três vezes, 189 respostas. As conversas que o robô nunca viu
-        ficaram separadas antes do teste. O atendimento era de teste, com as regras de uma loja: o que se prova aqui
-        é o método, não a qualidade de um robô específico.</p>
+      <p class="lede">63 conversas de loja, uma rodada cada, no nosso próprio atendimento, com as regras de uma loja
+        escritas antes do teste. O juiz recebeu a conversa, a conduta esperada e a resposta, e decidiu caso a caso.
+        Deu 16 acertos e 47 erros. Todo erro veio do conteúdo, nenhum de sistema fora do ar.</p>
       <div class="duas" style="align-items:start">
         <div class="tela"><img src="assets/relatorio.png" alt="Relatório do teste"></div>
         <div>
@@ -283,6 +284,27 @@ veredito                 <span class="c-aviso">não está pronto</span></pre>
       </div>
     </div>
   </section>
+
+  <!-- CASO:INICIO -->
+  <section class="fundo2" id="caso">
+    <div class="wrap">
+      <p class="kicker">O primeiro teste público</p>
+      <h2>Nós rodamos no nosso próprio atendimento, e ele não passou.</h2>
+      <p class="lede" id="caso-resumo">Rodamos as 63 conversas no nosso próprio atendimento, com o modelo deepseek-v4.1-flash, e o juiz foi o glm-5.4. Acertou 16 de 63 (25,4%, margem de 16,3 a 37,3).</p>
+      <div class="duas" style="margin-top:24px">
+        <div class="cartao">
+          <h3>O que medimos</h3>
+          <p style="margin:0;color:var(--mut)" id="caso-medida">63 conversas de loja, uma rodada cada, com a resposta certa anotada por caso. O juiz recebeu a conversa, a conduta esperada e a resposta do robô, e decidiu caso a caso.</p>
+        </div>
+        <div class="cartao">
+          <h3>O que falhou mais</h3>
+          <p style="margin:0;color:var(--mut)" id="caso-falhas">inventou fato que não tinha (9x); não pediu o dado que faltava (8x); errou cálculo ou regra (6x)</p>
+        </div>
+      </div>
+      <p style="margin-top:22px;font-size:13.5px;color:var(--fraco)" id="caso-limites">Teste de 2026-12-06, uma rodada por conversa, agente de teste com persona de loja. A margem é larga e o juiz é um modelo, não um humano treinado: ele mede aderência à conduta esperada, não elegância de escrita. O material ensina a calibrar esse juiz com kappa antes de usar o número para decidir.</p>
+    </div>
+  </section>
+  <!-- CASO:FIM -->
 
   <section class="fundo2" id="paraquem">
     <div class="wrap">
