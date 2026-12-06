@@ -65,6 +65,7 @@ p{text-wrap:pretty}
 .hero .sub{font-size:clamp(17px,1.7vw,20px);color:var(--tinta2);max-width:54ch;margin:22px 0 26px}
 .acoes{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .micro{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px;font-size:14px;color:var(--fraco)}
+@media(min-width:1000px){.micro{flex-wrap:nowrap}}
 .micro span{display:inline-flex;align-items:center;gap:7px}
 .tick{color:var(--ok);font-weight:700}
 
@@ -81,10 +82,10 @@ p{text-wrap:pretty}
 .bolinha{width:10px;height:10px;border-radius:50%}
 .terminal .tag{margin-left:auto;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:#8b877f;
   text-transform:uppercase}
-.terminal pre{margin:0;padding:18px;font-family:var(--mono);font-size:12.4px;line-height:1.8;color:#e6e3dc;
-  overflow-x:auto;max-width:100%}
+.terminal pre{margin:0;padding:16px 18px;font-family:var(--mono);font-size:11.8px;line-height:1.75;color:#e6e3dc;
+  overflow-x:hidden;white-space:pre-wrap;word-break:break-word;max-width:100%}
 .terminal .pe{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-top:1px solid #2a2a31;
-  background:#16161a;font-family:var(--mono);font-size:11px;color:#8b877f;flex-wrap:wrap}
+  background:#16161a;font-family:var(--mono);font-size:11px;color:#a9a49c;flex-wrap:wrap}
 .c-cmd{color:#7fb4ff}.c-bom{color:#7bdc94}.c-aviso{color:#e8b464}.c-fraco{color:#8b877f}
 
 /* faixa de números */
