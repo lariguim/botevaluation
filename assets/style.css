@@ -226,3 +226,12 @@
         border-top:1px solid var(--line);padding-top:22px;font-size:13.5px;color:var(--faint)}
   .ftag{font-family:var(--mono);font-size:12px;letter-spacing:.05em;color:var(--ghost)}
   @media(max-width:860px){.fgrid{grid-template-columns:1fr;gap:34px;margin-bottom:32px}}
+
+  /* CTA fixo no mobile */
+  .stickybuy{display:none}
+  @media(max-width:760px){
+    .stickybuy{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:40;
+      background:var(--ink);color:var(--paper);text-align:center;padding:15px 18px;border-radius:12px;
+      font-weight:600;font-size:15px;text-decoration:none;box-shadow:0 12px 30px -10px rgba(27,26,24,.6)}
+    body{padding-bottom:80px}
+  }
