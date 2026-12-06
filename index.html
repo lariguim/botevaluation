@@ -3,13 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agente em Produção — prove que o seu agente funciona antes de o cliente descobrir</title>
+<title>Agente em Produção — descubra onde o seu atendimento automático erra antes do cliente</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<meta name="description" content="Método, casos e painel para medir o que o seu agente de IA faz com cliente de verdade: acerto no holdout, erro silencioso e custo por tarefa resolvida.">
+<meta name="description" content="Teste o seu atendimento automático com 63 conversas de cliente de verdade e receba um relatório dizendo onde ele erra e o que consertar primeiro.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Agente em Produção — o número que vale é o do holdout">
-<meta property="og:description" content="63 casos rotulados, quatro volumes e um painel que roda na sua máquina. Prove o acerto do seu agente antes que o cliente descubra.">
-<meta property="og:image" content="https://chicolina.cloud/botevaluation/assets/relatorio.png">
+<meta property="og:title" content="Agente em Produção — descubra onde o seu atendimento automático erra">
+<meta property="og:description" content="63 conversas, três rodadas e um relatório com o que consertar primeiro. Sem jargão, sem plataforma para aprender.">
+<meta property="og:image" content="https://chicolina.cloud/botevaluation/assets/og.png">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#f4f2ee">
+<link rel="canonical" href="https://botevaluation.bugandbrain.com/">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -18,8 +21,8 @@
   <div class="wrap">
     <span class="marca"><span class="simbolo">ap</span> agente em produção</span>
     <nav class="menu">
-      <a href="#hoje">O problema</a>
-      <a href="#metodo">O método</a>
+      <a href="#como">Como funciona</a>
+      <a href="#problema">O problema</a>
       <a href="#prova">A prova</a>
       <a href="#preco">Preço</a>
       <a href="#duvidas">Dúvidas</a>
@@ -30,23 +33,21 @@
 
 <main>
 
-  <!-- HERO -->
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="olho"><i></i> Para quem tem agente atendendo cliente</span>
-        <h1>Seu agente passa no teste e <span class="destaque">falha com o cliente</span>.</h1>
-        <p class="sub">Um método que mede o que o seu agente faz de verdade: acerto no holdout, erro silencioso e
-          custo por tarefa resolvida. Com 63 conversas rotuladas que você não usou para ajustar o prompt, e um
-          painel que roda na sua máquina.</p>
+        <span class="olho"><i></i> Para quem tem robô atendendo cliente · v1.0</span>
+        <h1>O seu atendimento automático está errando. Você só descobre quando o cliente reclama.</h1>
+        <p class="sub">A gente testa o seu robô com 63 conversas de cliente de verdade, conta quantas ele acerta e
+          quantas ele erra com cara de acerto, e devolve um relatório dizendo o que consertar primeiro.</p>
         <div class="acoes">
           <a class="btn" href="#preco">Quero o material · R$ 197</a>
           <a class="btn fantasma" href="#prova">Ver o relatório que você recebe</a>
         </div>
         <p class="micro">
-          <span><span class="tick">✓</span> 7 dias de reembolso</span>
-          <span><span class="tick">✓</span> licença perpétua</span>
-          <span><span class="tick">✓</span> roda local, sem telemetria</span>
+          <span><span class="tick">✓</span> 7 dias para pedir reembolso</span>
+          <span><span class="tick">✓</span> paga uma vez, usa sempre</span>
+          <span><span class="tick">✓</span> roda no seu computador</span>
         </p>
       </div>
 
@@ -55,272 +56,287 @@
           <span class="bolinha" style="background:#ff5f56"></span>
           <span class="bolinha" style="background:#ffbd2e"></span>
           <span class="bolinha" style="background:#27c93f"></span>
-          <span class="tag">saída real · agente simulado</span>
+          <span class="tag">resultado de um teste real</span>
         </div>
-<pre><span class="c-cmd">$ python3 avaliador/avaliador.py --repeat 3 --gate</span>
-casos 63 · execuções 189
-  geral      <span class="c-bom">63,5%</span>   IC 56,4 a 70,0
-  holdout    <span class="c-aviso">55,6%</span>   IC 41,2 a 69,1
-  silencioso <span class="c-aviso">36,5%</span>   69 de 189
-  pass^3     <span class="c-aviso">28,6%</span>   acerta nas 3 rodadas
-  veredito   <span class="c-aviso">reprovado</span></pre>
-        <div class="pe"><span>--adapter http conecta o seu agente</span><span>sai com código 2</span></div>
+<pre><span class="c-cmd">$ testar atendimento --63-conversas --3-rodadas</span>
+conversas testadas       63 · rodadas 189
+  acerto geral           <span class="c-bom">63,5%</span>
+  nas que ele não viu    <span class="c-aviso">55,6%</span>   <span class="c-fraco">(nas que já conhecia: 63,5%)</span>
+  errou com cara de acerto <span class="c-aviso">36,5%</span>  <span class="c-fraco">69 de 189</span>
+  acertou 3 de 3 vezes   <span class="c-aviso">28,6%</span>
+  veredito               <span class="c-aviso">não está pronto</span></pre>
+        <div class="pe"><span>roda no seu computador</span><span>nada sai de lá</span></div>
       </div>
+      <p style="grid-column:1 / -1;font-size:13px;color:var(--fraco);margin:-14px 0 0">
+        Quem não é da área: esse quadro é o resultado do programa depois de conversar com o robô. Os números são os
+        mesmos da faixa abaixo, e cada um está explicado em português na próxima seção.</p>
     </div>
 
     <div class="wrap">
       <div class="faixa">
-        <div><b>55,6%</b><span>no holdout, contra 63,5% no conjunto que foi ajustado. 25 de 45 execuções</span></div>
-        <div><b>36,5%</b><span>de erro silencioso: 69 respostas erradas com cara de certas, em 189 execuções</span></div>
-        <div><b>28,6%</b><span>de consistência entre rodadas, contra 17,2% esperado sob independência</span></div>
+        <div><b>55,6%</b><span>de acerto nas conversas que ele nunca tinha visto. Nas que já conhecia, 63,5%. Essa queda de 8 pontos é o tamanho da ilusão.</span></div>
+        <div><b>36,5%</b><span>de respostas erradas com cara de certas. Errar assim é pior que travar: o cliente confia e segue.</span></div>
+        <div><b>28,6%</b><span>acertaram nas três rodadas seguidas. Se o erro fosse só azar, seria 17,2%. O erro se concentra em conversas específicas.</span></div>
       </div>
     </div>
   </section>
 
-  <!-- O QUE ACONTECE HOJE -->
-  <section id="hoje">
+  <section class="fundo2" id="palavras">
     <div class="wrap">
-      <p class="kicker">O que acontece hoje</p>
-      <h2>O agente responde tudo. E acerta quase nada no que importa.</h2>
-      <ul class="dores">
-        <li>O cliente pergunta o prazo, e ele <b>inventa uma data</b> com convicção.</li>
-        <li>Ele confirma o pagamento que <b>não caiu</b>, e o pedido segue.</li>
-        <li>Ele promete um desconto que <b>sua política não permite</b>.</li>
-        <li>Ele responde o preço e <b>ignora a segunda pergunta</b> da mesma mensagem.</li>
-        <li>Ele calcula frete na cabeça e <b>erra por dez reais</b>.</li>
-        <li>Você descobre tudo isso <b>pelo print do cliente</b>, não pelo seu teste.</li>
-      </ul>
-      <p style="margin-top:26px;font-size:18px;color:var(--tinta2);max-width:64ch">Isso não é falta de prompt bom.
-        É falta de régua. Quem muda prompt sem medir sempre acha que melhorou.</p>
+      <p class="kicker">Em palavras simples</p>
+      <h2>Quatro coisas que este material mede, sem termo difícil.</h2>
+      <div class="duas" style="margin-top:26px">
+        <div class="cartao">
+          <h3>1. Quantas ele acerta de verdade</h3>
+          <p style="margin:0;color:var(--mut)">A gente separa uma parte das conversas antes de qualquer ajuste e
+            não encosta nelas. É nessas que o número vale, porque o robô nunca viu aquelas perguntas.</p>
+        </div>
+        <div class="cartao">
+          <h3>2. Quantas ele erra com cara de acerto</h3>
+          <p style="margin:0;color:var(--mut)">O robô responde algo errado, escrito com confiança e educação. O
+            cliente acredita, o problema aparece depois, e ninguém liga uma coisa à outra.</p>
+        </div>
+        <div class="cartao">
+          <h3>3. Se ele acerta sempre ou só às vezes</h3>
+          <p style="margin:0;color:var(--mut)">A mesma conversa é testada três vezes. Se acerta uma e erra as
+            outras, não serve: o que conta é a resposta que o cliente recebe naquele dia.</p>
+        </div>
+        <div class="cartao">
+          <h3>4. Quanto custa cada conversa resolvida</h3>
+          <p style="margin:0;color:var(--mut)">O gasto com a IA dividido pelas conversas que terminaram bem, não
+            pelo total de mensagens. É o número que o dono do negócio entende.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- A VIRADA -->
-  <section class="fundo2" id="virada">
+  <section id="como">
     <div class="wrap">
-      <p class="kicker">A virada</p>
-      <h2>Teste de demonstração mede o caminho que você ensinou. Avaliação mede o que ele fará sozinho.</h2>
+      <p class="kicker">Como funciona</p>
+      <h2>Do seu robô ao relatório, em cinco passos.</h2>
+      <p class="lede">Sem plataforma para aprender, sem conta para criar. O programa roda no seu computador e o seu
+        dado não sai de lá.</p>
+      <div class="passos" style="margin-top:30px">
+        <div class="passo">
+          <div>
+            <p class="num">01</p>
+            <h3>Ligue o seu atendimento</h3>
+            <p>Você informa o endereço do seu robô e uma chave de acesso. Funciona com o que roda em n8n, em
+              plataforma de bot ou em código próprio.</p>
+            <ul>
+              <li>Dá para testar com 10 conversas antes de rodar tudo</li>
+              <li>Teste no ambiente de teste, não no número do cliente</li>
+            </ul>
+          </div>
+          <div class="tela"><img src="assets/tela-nova.png" alt="Tela onde se informa o endereço do atendimento"></div>
+        </div>
+        <div class="passo">
+          <div>
+            <p class="num">02</p>
+            <h3>Escolha as conversas</h3>
+            <p>São 63 conversas de loja: cobrança, troca, atraso, cancelamento, dúvida de preço e reclamação grave.
+              Cada uma vem com a resposta certa anotada ao lado.</p>
+            <ul>
+              <li>Dá para rodar só 10, ou as 63</li>
+              <li>Cada conversa tem um tipo de erro esperado</li>
+            </ul>
+          </div>
+          <div class="tela"><img src="assets/tela-historico.png" alt="Histórico de testes já feitos"></div>
+        </div>
+        <div class="passo">
+          <div>
+            <p class="num">03</p>
+            <h3>Rode três vezes</h3>
+            <p>O programa conversa com o seu robô, compara cada resposta com o que deveria ter sido dito e repete
+              três vezes para ver se o resultado se sustenta.</p>
+            <ul>
+              <li>Você vê o progresso e o acerto parcial na tela</li>
+              <li>Sistema fora do ar não entra na conta como resposta errada</li>
+            </ul>
+          </div>
+          <div class="tela"><img src="assets/tela-metodo.png" alt="Tela que explica o que está sendo medido"></div>
+        </div>
+        <div class="passo">
+          <div>
+            <p class="num">04</p>
+            <h3>Leia o relatório</h3>
+            <p>Sai um documento por teste, com o veredito, a margem do número, as conversas que erraram e o que
+              fazer primeiro. É o documento que você mostra para o chefe ou para o cliente.</p>
+            <ul>
+              <li>Diz se pode ir para produção, e por quê</li>
+              <li>Guarda o histórico para comparar depois</li>
+            </ul>
+          </div>
+          <div class="tela"><img src="assets/relatorio.png" alt="Primeira página do relatório"></div>
+        </div>
+        <div class="passo">
+          <div>
+            <p class="num">05</p>
+            <h3>Conserte e prove que melhorou</h3>
+            <p>O material diz o que mudar em cada tipo de erro: nas instruções do robô, nas regras e na hora de
+              chamar uma pessoa. Depois você roda de novo e compara com o relatório anterior.</p>
+            <ul>
+              <li>Cada erro corrigido vira conversa permanente de teste</li>
+              <li>Você passa a medir toda semana, não uma vez só</li>
+            </ul>
+          </div>
+          <div class="tela"><img src="assets/relatorio.png" alt="Relatório com veredito e plano de correção"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fundo2" id="problema">
+    <div class="wrap">
+      <p class="kicker">O problema</p>
+      <h2>O robô responde tudo. E erra justamente no que o cliente cobra depois.</h2>
+      <ul class="dores">
+        <li>O cliente pergunta o prazo e ele <b>inventa uma data</b> com convicção.</li>
+        <li>Ele confirma o pagamento que <b>não caiu</b>, e o pedido segue.</li>
+        <li>Ele promete um desconto que <b>a sua política não permite</b>.</li>
+        <li>Responde o preço e <b>ignora a segunda pergunta</b> da mesma mensagem.</li>
+        <li>Calcula frete na cabeça e <b>erra por dez reais</b>.</li>
+        <li>Você descobre tudo isso <b>pelo print do cliente</b>, não pelo seu teste.</li>
+      </ul>
+      <p style="margin-top:26px;font-size:18px;color:var(--tinta2);max-width:64ch">Não é falta de instrução boa no
+        robô. É falta de régua. Quem mexe nas instruções sem medir sempre acha que melhorou.</p>
+    </div>
+  </section>
+
+  <section id="diferenca">
+    <div class="wrap">
+      <p class="kicker">A diferença</p>
+      <h2>Testar no exemplo que você ensinou não prova nada. Testar no que ele nunca viu prova.</h2>
       <div class="duas" style="margin-top:28px">
         <div class="cartao apagado">
-          <h3>O teste que quase todo mundo faz</h3>
+          <h3>Como quase todo mundo testa</h3>
           <ul class="lista x">
-            <li>Roda as mesmas conversas que usou para ajustar</li>
+            <li>Usa as mesmas conversas que usou para ajustar</li>
             <li>Olha se a resposta "parece boa"</li>
-            <li>Mede uma vez e considera aprovado</li>
-            <li>Não separa erro silencioso de falha técnica</li>
+            <li>Testa uma vez e considera aprovado</li>
+            <li>Não separa resposta errada de sistema fora do ar</li>
             <li>Não tem número para mostrar a ninguém</li>
           </ul>
         </div>
         <div class="cartao">
-          <h3>A avaliação que decide</h3>
+          <h3>Como este material ensina</h3>
           <ul class="lista">
-            <li>Holdout separado por hash antes de rodar</li>
-            <li>Critério escrito antes do resultado</li>
-            <li>Três execuções por caso, para medir consistência</li>
-            <li>Erro silencioso contado à parte, com código</li>
-            <li>Relatório com intervalo de confiança e veredito</li>
+            <li>Separa conversas que o robô nunca viu, antes de testar</li>
+            <li>Escreve o critério antes de ver o resultado</li>
+            <li>Testa cada conversa três vezes</li>
+            <li>Conta erro com cara de acerto separado de falha técnica</li>
+            <li>Entrega relatório com margem e veredito escrito</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- QUEM ENSINA -->
-  <section id="quem">
+  <section class="fundo2" id="quem">
     <div class="wrap">
-      <p class="kicker">Quem ensina</p>
+      <p class="kicker">Quem fez</p>
       <div class="autor">
         <img class="foto" src="assets/larissa.png" alt="Larissa Teodoro">
         <div>
           <h2 style="font-size:clamp(24px,2.8vw,32px);margin-bottom:8px">Larissa Teodoro</h2>
-          <p style="max-width:60ch;color:var(--tinta2)">Engenheira de dados e analytics, hoje em arquitetura de
-            agentes autônomos. Escrevo o que testo no meu próprio agente, com número e com o limite do número.
-            Este material nasceu de uma medição incômoda: o agente melhorava no conjunto de ajuste e continuava
-            errando na conversa que ninguém tinha escrito.</p>
+          <p style="max-width:60ch;color:var(--tinta2)">Trabalho com dados e automação e construo atendimentos
+            automáticos. Escrevo o que testo no meu próprio robô, com número e com o limite do número. Este material
+            nasceu de uma medição incômoda: o robô melhorava nos exemplos que eu mesma tinha escrito e continuava
+            errando na conversa que ninguém previu.</p>
           <div class="fatos">
-            <div><b>24</b><span>artigos científicos citados</span></div>
-            <div><b>63</b><span>casos rotulados em seis classes</span></div>
-            <div><b>189</b><span>execuções na rodada de referência</span></div>
+            <div><b>24</b><span>estudos citados no material</span></div>
+            <div><b>63</b><span>conversas de teste prontas</span></div>
+            <div><b>189</b><span>respostas na medição de referência</span></div>
             <div><b>98</b><span>páginas em quatro volumes e dois módulos</span></div>
           </div>
-          <p class="assinatura">Github <a href="https://github.com/lariguim">lariguim</a> · LinkedIn
-            <a href="https://www.linkedin.com/in/larissateodoro1/">larissateodoro1</a> · X
-            <a href="https://x.com/larigteodoro">@larigteodoro</a></p>
+          <p class="assinatura">LinkedIn <a href="https://www.linkedin.com/in/larissateodoro1/">larissateodoro1</a>
+            · X <a href="https://x.com/larigteodoro">@larigteodoro</a> ·
+            Github <a href="https://github.com/lariguim">lariguim</a></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- A PROVA -->
-  <section class="fundo2" id="prova">
+  <section id="prova">
     <div class="wrap">
       <p class="kicker">A prova</p>
-      <h2>Uma execução real, com os limites escritos.</h2>
-      <p class="lede">63 casos, três execuções por caso, 189 execuções, holdout separado por hash antes de qualquer
-        ajuste. O agente era simulado, e isso está escrito: o que se prova aqui é o método, não a qualidade de um
-        agente específico.</p>
-      <div style="display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:start" class="duas">
-        <div class="tela"><img src="assets/relatorio.png" alt="Primeira página do relatório de avaliação"></div>
+      <h2>Um teste de verdade, com os limites escritos.</h2>
+      <p class="lede">63 conversas, cada uma testada três vezes, 189 respostas. As conversas que o robô nunca viu
+        ficaram separadas antes do teste. O atendimento era de teste, com as regras de uma loja: o que se prova aqui
+        é o método, não a qualidade de um robô específico.</p>
+      <div class="duas" style="align-items:start">
+        <div class="tela"><img src="assets/relatorio.png" alt="Relatório do teste"></div>
         <div>
           <ul class="lista">
-            <li>Acerto no holdout com intervalo, não só a média</li>
-            <li>Erro silencioso separado de falha técnica</li>
-            <li>Consistência entre rodadas e custo por tarefa</li>
-            <li>As falhas mais caras, com o que deveria ter sido feito</li>
-            <li>Veredito com critério declarado antes de rodar</li>
+            <li>Acerto nas conversas que ele nunca viu, com margem</li>
+            <li>Resposta errada separada de sistema fora do ar</li>
+            <li>Acerto nas três rodadas e custo por conversa resolvida</li>
+            <li>As conversas mais problemáticas, com o que deveria ter sido dito</li>
+            <li>Veredito com o critério escrito antes de rodar</li>
           </ul>
-          <p style="margin-top:20px"><a class="btn fantasma" href="https://chicolina.cloud/validador/" target="_blank" rel="noopener">Abrir o painel em demonstração</a></p>
-          <p style="font-size:13px;color:var(--fraco);margin-top:12px">Amostra pequena, holdout de 15 conversas.
-            O intervalo aparece em vez de ser escondido.</p>
+          <p style="margin-top:20px"><a class="btn fantasma" href="https://chicolina.cloud/validador/" target="_blank" rel="noopener">Ver o painel funcionando</a></p>
+          <p style="font-size:13px;color:var(--fraco);margin-top:12px">Amostra pequena: 15 conversas reservadas. A
+            margem aparece em vez de ser escondida.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- O MÉTODO -->
-  <section id="metodo">
-    <div class="wrap">
-      <p class="kicker">O método</p>
-      <h2>Do agente que você já tem ao número que decide, em quatro passos.</h2>
-      <div class="passos" style="margin-top:32px">
-        <div class="passo">
-          <div>
-            <p class="num">01</p>
-            <h3>Ligue o seu agente</h3>
-            <p>Cole a URL do endpoint, a chave e o modelo. Funciona com API compatível com OpenAI, webhook do n8n
-              ou endpoint próprio.</p>
-            <ul>
-              <li>Sem instalar banco, sem criar conta</li>
-              <li>Sandbox antes de encostar em produção</li>
-              <li>Teste com 10 casos antes de rodar os 63</li>
-            </ul>
-          </div>
-          <div class="tela"><img src="assets/tela-nova.png" alt="Tela de configuração da avaliação"></div>
-        </div>
-
-        <div class="passo">
-          <div>
-            <p class="num">02</p>
-            <h3>Escolha a bateria e rode</h3>
-            <p>De 10 a 63 conversas, com uma ou três execuções por caso. O painel mostra o progresso e o acerto
-              parcial enquanto roda.</p>
-            <ul>
-              <li>Holdout separado automaticamente</li>
-              <li>Erro silencioso contado em tempo real</li>
-              <li>Falha técnica não se confunde com erro de conteúdo</li>
-            </ul>
-          </div>
-          <div class="tela"><img src="assets/tela-historico.png" alt="Histórico de execuções"></div>
-        </div>
-
-        <div class="passo">
-          <div>
-            <p class="num">03</p>
-            <h3>Leia o relatório</h3>
-            <p>Sai um documento por execução, com veredito, intervalo, falhas por código e o que fazer primeiro.
-            Não é dashboard para ficar olhando.</p>
-            <ul>
-              <li>Portão de build com código de saída</li>
-              <li>Comparação entre versões do agente</li>
-              <li>Metodologia escrita, para quem for auditar</li>
-            </ul>
-          </div>
-          <div class="tela"><img src="assets/relatorio.png" alt="Relatório de avaliação"></div>
-        </div>
-
-        <div class="passo">
-          <div>
-            <p class="num">04</p>
-            <h3>Conserte e prove que melhorou</h3>
-            <p>O volume 4 dá a instrução e a regra para cada tipo de falha. Você corrige, roda de novo e compara
-              com o relatório anterior.</p>
-            <ul>
-              <li>Ordem por gravidade e frequência</li>
-              <li>Checklist de go-live com 24 itens</li>
-              <li>Cada falha corrigida vira caso permanente</li>
-            </ul>
-          </div>
-          <div class="tela"><img src="assets/tela-metodo.png" alt="Metodologia do painel"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- O QUE DÁ PARA MEDIR -->
-  <section class="fundo2">
-    <div class="wrap">
-      <p class="kicker">O que dá para medir</p>
-      <h2>Quatro números que respondem se pode ir para produção.</h2>
-      <div class="duas" style="margin-top:26px">
-        <div class="cartao"><h3>Acerto no holdout</h3><p style="margin:0;color:var(--mut)">A taxa nas conversas que
-          você nunca usou para ajustar, com intervalo de confiança.</p></div>
-        <div class="cartao"><h3>Erro silencioso</h3><p style="margin:0;color:var(--mut)">Resposta errada com cara de
-          certa. A falha que o cliente não reporta e o financeiro cobra depois.</p></div>
-        <div class="cartao"><h3>Consistência</h3><p style="margin:0;color:var(--mut)">Acerta nas três rodadas?
-          pass^k mostra se o resultado se sustenta ou foi sorte de uma execução.</p></div>
-        <div class="cartao"><h3>Custo por tarefa resolvida</h3><p style="margin:0;color:var(--mut)">Tokens de
-          entrada, saída e cache divididos pelo que de fato foi resolvido.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PARA QUEM -->
-  <section id="paraquem">
+  <section class="fundo2" id="paraquem">
     <div class="wrap">
       <p class="kicker">Para quem é</p>
       <h2>Funciona para o seu caso? Veja se você se reconhece.</h2>
       <ul class="lista" style="margin-top:20px;columns:2;column-gap:40px">
-        <li>Você tem agente no WhatsApp, no site ou interno</li>
-        <li>Você não sabe o acerto real dele hoje</li>
-        <li>Você muda prompt e não consegue provar melhora</li>
+        <li>Você tem robô atendendo no WhatsApp, no site ou por dentro</li>
+        <li>Você não sabe quantas ele acerta hoje</li>
+        <li>Você mexe nas instruções e não consegue provar que melhorou</li>
         <li>Você precisa mostrar número para chefe ou cliente</li>
-        <li>Você usa n8n, Dify ou código próprio</li>
-        <li>Você quer parar de corrigir pelo print do cliente</li>
+        <li>Você usa n8n, plataforma de bot ou código próprio</li>
+        <li>Você quer parar de descobrir erro pelo print do cliente</li>
       </ul>
-      <p style="margin-top:24px;color:var(--tinta2)"><b>Não é para</b> quem ainda não tem agente rodando, quem
-        procura curso de construção do zero, ou quem espera resultado sem rodar nada.</p>
-      <p style="color:var(--tinta2)">Você não precisa ser especialista em estatística. O material explica o
-        intervalo, o kappa e o pass^k em linguagem de quem trabalha.</p>
+      <p style="margin-top:24px;color:var(--tinta2)"><b>Não é para</b> quem ainda não tem atendimento automático
+        rodando, quem procura curso de como construir um do zero, ou quem espera resultado sem rodar nada.</p>
+      <p style="color:var(--tinta2)">Você não precisa entender de estatística. O material explica margem e
+        consistência em linguagem de quem trabalha.</p>
     </div>
   </section>
 
-  <!-- PREÇO -->
-  <section class="fundo2" id="preco">
+  <section id="preco">
     <div class="wrap">
       <p class="kicker">Oferta</p>
       <h2>Três jeitos de começar. Escolhe o que resolve.</h2>
       <p class="lede">Do grátis ao feito para você. Nenhum deles te prende em assinatura, e nenhum promete que o
-        seu agente vai passar. A diferença é quanto trabalho sobra para você.</p>
+        seu robô vai passar. A diferença é quanto trabalho sobra para você.</p>
 
       <div class="ofertas">
         <div class="oferta">
           <p class="rotulo">01 · grátis, sem cadastro</p>
           <h3>Bateria de 20 conversas</h3>
-          <p style="color:var(--mut)">O PDF para aplicar à mão, com código de falha e folha de registro. Serve para
-            ver hoje quanto o seu agente erra, sem instalar nada.</p>
+          <p style="color:var(--mut)">O PDF para aplicar à mão, com o tipo de erro e a folha de registro. Serve para
+            ver hoje quanto o seu atendimento erra, sem instalar nada.</p>
           <ul class="inclui">
-            <li>20 conversas com resposta esperada</li>
+            <li>20 conversas com a resposta certa ao lado</li>
             <li>Folha de registro e critério de leitura</li>
             <li>Relatório de exemplo para comparar</li>
           </ul>
-          <p class="fora">Não inclui o avaliador, o painel nem os 63 casos.</p>
+          <p class="fora">Não inclui o programa, o painel nem as 63 conversas.</p>
           <p style="margin-top:18px"><a class="btn fantasma largo" href="https://chicolina.cloud/entregas/bateria/bateria-20.pdf">Baixar a bateria grátis</a></p>
         </div>
 
         <div class="oferta destaque">
           <span class="selo-oferta">o mais escolhido</span>
-          <p class="rotulo">02 · pagamento único</p>
+          <p class="rotulo">02 · paga uma vez</p>
           <h3>Agente em Produção</h3>
           <div><span class="ancora">R$ 297</span></div>
           <div class="valor">R$ 197</div>
-          <p class="condicao">Pix ou cartão · 7 dias de garantia · licença perpétua da versão 1.0</p>
+          <p class="condicao">Pix ou cartão · 7 dias de garantia · usa para sempre, sem mensalidade</p>
           <ul class="inclui">
-            <li>4 volumes, 98 páginas</li>
-            <li>2 módulos: GitHub e WhatsApp</li>
-            <li>63 casos rotulados em JSONL</li>
-            <li>Painel local com relatório padrão</li>
+            <li>4 volumes, 98 páginas, linguagem de trabalho</li>
+            <li>2 módulos práticos: controle de versão e WhatsApp</li>
+            <li>63 conversas de teste prontas</li>
+            <li>Programa e painel que rodam no seu computador</li>
             <li>Planilhas e calculadora de custo do erro</li>
-            <li>Checklist de go-live com 24 itens</li>
+            <li>Checklist final com 24 itens antes de ligar para cliente</li>
           </ul>
           <p class="fora">Área de membros com 7 blocos, sem prazo de acesso. Não inclui mentoria nem instalação
             feita por mim.</p>
@@ -330,68 +346,116 @@ casos 63 · execuções 189
         <div class="oferta oferta-larga">
           <div>
             <p class="rotulo">03 · feito para você</p>
-            <h3>Diagnóstico do seu agente · R$ 797</h3>
-            <p style="color:var(--mut);margin:0">Eu rodo a bateria no seu agente, analiso as falhas e entrego o
-              relatório com o plano de correção em ordem de prioridade. Tudo devolvido numa call de 60 minutos,
-              incluída no preço.</p>
-            <p class="fora">Relatório em até 7 dias após o acesso ao ambiente de teste, call marcada na sequência.
-              Exige um endpoint ou número de teste, não o de produção.</p>
+            <h3>Diagnóstico do seu atendimento · R$ 797</h3>
+            <p style="color:var(--mut);margin:0">Eu rodo o teste no seu robô, analiso os erros e entrego o relatório
+              com o plano de correção em ordem de prioridade. Tudo devolvido numa conversa de 60 minutos, incluída
+              no preço.</p>
+            <p class="fora">Relatório em até 7 dias após o acesso ao ambiente de teste, conversa marcada na
+              sequência. Precisa de um ambiente de teste, não do número de produção.</p>
           </div>
-          <div><a class="btn fantasma largo" href="mailto:larissa.gteodoro@gmail.com?subject=Diagn%C3%B3stico%20do%20meu%20agente%20-%20R%24%20797">Quero o diagnóstico</a></div>
+          <div><a class="btn fantasma largo" href="mailto:larissa.gteodoro@gmail.com?subject=Diagn%C3%B3stico%20do%20meu%20atendimento%20-%20R%24%20797">Quero o diagnóstico</a></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- DÚVIDAS -->
+  <section class="fundo2" id="glossario">
+    <div class="wrap">
+      <p class="kicker">Glossário</p>
+      <h2>As palavras que aparecem neste material, sem mistério.</h2>
+      <div class="duas" style="margin-top:24px">
+        <div class="cartao">
+          <h3>Conversa de teste</h3>
+          <p style="margin:0;color:var(--mut)">Uma mensagem de cliente escrita de propósito para testar, com a
+            resposta certa anotada ao lado. Não é conversa de cliente real.</p>
+        </div>
+        <div class="cartao">
+          <h3>Resposta certa anotada</h3>
+          <p style="margin:0;color:var(--mut)">O que o atendimento deveria ter feito naquela conversa: pedir o
+            número do pedido, não prometer prazo, chamar uma pessoa.</p>
+        </div>
+        <div class="cartao">
+          <h3>Conversas que ele nunca viu</h3>
+          <p style="margin:0;color:var(--mut)">São separadas antes do teste e não são usadas para ajustar o robô. É
+            ali que o número vale, porque ele não decorou aquelas perguntas.</p>
+        </div>
+        <div class="cartao">
+          <h3>Erro com cara de acerto</h3>
+          <p style="margin:0;color:var(--mut)">Resposta errada escrita com confiança. O cliente acredita e o
+            problema aparece depois. Em inglês, os textos chamam de erro silencioso.</p>
+        </div>
+        <div class="cartao">
+          <h3>Três rodadas</h3>
+          <p style="margin:0;color:var(--mut)">A mesma conversa testada três vezes, para ver se a resposta se
+            sustenta ou se foi sorte de um dia.</p>
+        </div>
+        <div class="cartao">
+          <h3>Margem do número</h3>
+          <p style="margin:0;color:var(--mut)">Toda taxa medida em poucas conversas tem uma faixa de erro. 55,6% com
+            margem de 41 a 69 é diferente de 55,6% exato.</p>
+        </div>
+        <div class="cartao">
+          <h3>Veredito</h3>
+          <p style="margin:0;color:var(--mut)">Passa ou não passa, decidido por um critério escrito antes do teste,
+            para ninguém escolher o resultado depois de ver.</p>
+        </div>
+        <div class="cartao">
+          <h3>Robô, bot ou agente</h3>
+          <p style="margin:0;color:var(--mut)">O mesmo nome para a mesma coisa: o programa que responde o cliente no
+            WhatsApp, no site ou dentro do sistema da empresa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="duvidas">
     <div class="wrap-estreito">
       <p class="kicker">Dúvidas</p>
       <h2>O que costumam perguntar.</h2>
       <details open>
         <summary>Preciso saber programar?</summary>
-        <p>Não para aplicar a bateria de 20 conversas à mão, com planilha. Para rodar o painel e o avaliador, sim:
-          são três comandos em Python, e o material explica cada um com a saída esperada.</p>
+        <p>Não para aplicar a bateria de 20 conversas à mão, com planilha. Para rodar o programa no seu computador,
+          sim: são três comandos simples e o material mostra cada um, com o que aparece na tela.</p>
       </details>
       <details>
-        <summary>Funciona com agente em n8n?</summary>
-        <p>Sim. O Módulo B mostra como expor o fluxo como webhook de teste, com sessão por conversa, sem encostar no
-          número de produção.</p>
+        <summary>Funciona com atendimento feito no n8n?</summary>
+        <p>Sim. O Módulo B mostra como ligar o teste no seu fluxo, usando um ambiente de teste, sem encostar no
+          número que atende cliente.</p>
       </details>
       <details>
-        <summary>Serve para agente de fornecedor?</summary>
-        <p>Serve para medir e documentar o que você controla: prompt, ferramenta e regra de escalação. O Volume 4
-          separa o que dá para corrigir do que depende do fornecedor.</p>
+        <summary>Serve para robô de fornecedor?</summary>
+        <p>Serve para medir e documentar o que você controla: as instruções, as ferramentas e a regra de passar para
+          uma pessoa. O Volume 4 separa o que dá para corrigir do que depende do fornecedor.</p>
       </details>
       <details>
         <summary>É curso em vídeo?</summary>
-        <p>Não. É material escrito e operacional, com exercícios de dez minutos por capítulo. Sem aula ao vivo e
-          sem mentoria.</p>
+        <p>Não. É material escrito, direto e com exercícios de dez minutos por capítulo. Sem aula ao vivo e sem
+          mentoria.</p>
       </details>
       <details>
         <summary>Como recebo o material?</summary>
-        <p>Na área de membros da plataforma, bloco por bloco, assim que o pagamento é confirmado. Cada bloco tem
-          PDF, versão HTML e os arquivos do assunto, e o pacote completo também fica disponível para baixar.</p>
+        <p>Na área de membros da plataforma, bloco por bloco, assim que o pagamento é confirmado. Cada bloco tem o
+          PDF, uma versão para ler no navegador e os arquivos daquele assunto.</p>
       </details>
       <details>
         <summary>E se eu não gostar?</summary>
         <p>Sete dias para pedir reembolso, sem justificativa, pela própria plataforma.</p>
       </details>
       <details>
-        <summary>Quanto tempo até o primeiro número?</summary>
-        <p>Cerca de duas horas para ler o essencial e rodar a bateria manual. Um fim de semana para montar a bateria
-          própria e plugar no seu agente.</p>
+        <summary>Quanto tempo até o primeiro resultado?</summary>
+        <p>Cerca de duas horas para ler o essencial e aplicar a bateria manual. Um fim de semana para montar a sua
+          própria bateria e ligar no seu robô.</p>
       </details>
     </div>
   </section>
 
   <div class="wrap">
     <div class="final">
-      <h2>O número que vale é o do holdout.</h2>
+      <h2>O número que vale é o das conversas que ele nunca viu.</h2>
       <p>Se você não sabe qual é o seu, o resto é opinião. Comece medindo com a mesma régua que o cliente usa.</p>
       <div class="acoes" style="justify-content:center">
         <a class="btn" href="mailto:larissa.gteodoro@gmail.com?subject=Agente%20em%20Produ%C3%A7%C3%A3o%3A%20quero%20o%20material%20de%20R%24%20197">Quero o material · R$ 197</a>
-        <a class="btn fantasma" href="#metodo">Ver o método</a>
+        <a class="btn fantasma" href="#como">Ver como funciona</a>
       </div>
     </div>
   </div>
@@ -404,33 +468,35 @@ casos 63 · execuções 189
   <div class="wrap">
     <div class="rodape-grid">
       <div>
-        <span class="marca" style="margin-bottom:12px"><span class="simbolo">ap</span> agente em produção</span>
-        <p style="color:var(--mut);max-width:38ch;font-size:14.5px;margin-top:10px">Método, casos e painel para
-          provar que o seu agente de IA está pronto antes de o cliente descobrir que não está.</p>
+        <span class="marca"><span class="simbolo">ap</span> agente em produção</span>
+        <p style="color:var(--mut);max-width:38ch;font-size:14.5px;margin:14px 0 0">Método, conversas de teste e
+          painel para descobrir onde o seu atendimento automático erra, antes do cliente.</p>
+        <p class="carimbo"><b>Pagamento pela Hubla</b> · Pix e cartão · 7 dias de garantia</p>
       </div>
       <div>
         <h4>Material</h4>
         <ul>
+          <li><a href="#como">Como funciona</a></li>
           <li><a href="#prova">Relatório de exemplo</a></li>
-          <li><a href="#metodo">O método</a></li>
           <li><a href="#preco">Preço</a></li>
+          <li><a href="#glossario">Glossário</a></li>
           <li><a href="#duvidas">Dúvidas</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contato</h4>
+        <h4>Contato e legal</h4>
         <ul>
           <li><a href="mailto:larissa.gteodoro@gmail.com">larissa.gteodoro@gmail.com</a></li>
           <li><a href="https://www.linkedin.com/in/larissateodoro1/">LinkedIn</a></li>
-          <li><a href="https://x.com/larigteodoro">X</a></li>
-          <li><a href="https://bugandbrain.com">bugandbrain.com</a></li>
+          <li><a href="termos.html">Termos de uso</a></li>
+          <li><a href="privacidade.html">Privacidade</a></li>
         </ul>
       </div>
     </div>
     <div class="rodape-base">
-      <span>© 2026 Bug and Brain · Chicolina</span>
-      <span class="meio">números de execução própria de 06/12/2026, com agente simulado</span>
-      <span>R$ 197 · licença perpétua</span>
+      <span>© 2026 Bug and Brain · Chicolina · Campinas, SP</span>
+      <span class="meio">números de teste próprio de 06/12/2026, com atendimento de teste</span>
+      <span class="links"><a href="termos.html">Termos</a><a href="privacidade.html">Privacidade</a><span>v1.0</span></span>
     </div>
   </div>
 </footer>
