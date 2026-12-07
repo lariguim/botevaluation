@@ -232,3 +232,33 @@ footer{background:var(--branco);border-top:1px solid var(--linha);padding:48px 0
 .legal p,.legal li{color:var(--tinta2);font-size:16px}
 .legal ul{padding-left:20px;margin:0 0 18px}
 .legal a.voltar{font-family:var(--mono);font-size:13px;color:var(--fraco);display:inline-block;margin-bottom:24px}
+
+/* página de diagnóstico */
+.diag .volta{font-family:"Roboto Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+  .diag .bloco-oferta{border:1px solid var(--linha);border-radius:16px;padding:26px;background:var(--branco)}
+  .diag .preco-linha{display:flex;align-items:baseline;gap:10px;margin:6px 0 4px}
+  .diag .preco-linha b{font-size:44px;letter-spacing:-.04em;font-weight:680;font-variant-numeric:tabular-nums}
+  .diag .preco-linha span{color:var(--mut);font-size:14px}
+  .duas-listas{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:14px}
+  @media(max-width:760px){.duas-listas{grid-template-columns:1fr}}
+  .diag .passos-num{list-style:none;padding:0;margin:0;counter-reset:p}
+  .diag .passos-num li{counter-increment:p;position:relative;padding-left:44px;margin-bottom:18px}
+  .diag .passos-num li:before{content:counter(p,decimal-leading-zero);position:absolute;left:0;top:1px;font-family:"Roboto Mono",monospace;font-size:12px;color:var(--mut);border:1px solid var(--linha);border-radius:8px;padding:3px 7px}
+  .diag .faixa-limite{border-left:3px solid var(--azul);padding:12px 0 12px 16px;color:var(--tinta2);margin:22px 0}
+  .diag .topo .barra{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:nowrap}
+  .diag .topo .menu{display:flex;align-items:center;gap:22px;flex-wrap:nowrap}
+  .diag .topo .menu a{font-size:14px;color:var(--tinta2)}
+  .diag .topo .marca{display:flex;align-items:center;gap:10px;white-space:nowrap}
+  .diag .hero-grade{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+  @media(max-width:900px){.diag .hero-grade{grid-template-columns:1fr;gap:26px}.diag .topo .menu a:not(.topo-cta){display:none}}
+  .diag .amostra-rel{border:1px solid var(--linha);border-radius:16px;background:var(--branco);overflow:hidden}
+  .diag .amostra-rel .cab{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--linha);font-family:"Roboto Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .diag .amostra-rel .corpo{padding:16px 18px}
+  .diag .amostra-rel .linha{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--linha);font-size:13.5px}
+  .diag .amostra-rel .linha:last-child{border-bottom:none}
+  .diag .amostra-rel .linha b{font-family:"Roboto Mono",monospace;font-variant-numeric:tabular-nums}
+  .diag .amostra-rel .selo-ok{color:#1B5E20;background:#E9FBD9;border-radius:999px;padding:1px 8px;font-size:11.5px;font-family:"Roboto Mono",monospace}
+  .diag .amostra-rel .selo-falha{color:#A3180F;background:#FFE8E6;border-radius:999px;padding:1px 8px;font-size:11.5px;font-family:"Roboto Mono",monospace}
+  .diag .amostra-rel .pe{padding:12px 18px;border-top:1px solid var(--linha);background:#FAFAF9;color:var(--mut);font-size:12px}
+.diag .hero h1{font-size:clamp(30px,3.4vw,46px);line-height:1.12}
+@media(max-width:900px){.diag .hero h1{font-size:clamp(27px,7vw,36px)}}
