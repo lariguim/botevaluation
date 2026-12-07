@@ -160,7 +160,7 @@ h2{font-size:clamp(26px,3.2vw,40px);max-width:24ch;margin-bottom:16px}
 .oferta .bloco-preco{margin:2px 0 10px;min-height:64px;display:flex;flex-direction:column;justify-content:flex-end}
 .oferta .cta{margin-top:auto;padding-top:20px}
 .oferta .nota-fim{margin:10px 0 0}
-.oferta.destaque{border-color:var(--tinta);box-shadow:var(--sombra)}
+.oferta.principal{border-color:var(--tinta);box-shadow:var(--sombra)}
 .selo-oferta{position:absolute;top:-12px;left:24px;background:var(--tinta);color:var(--papel);
   font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;
   border-radius:999px}
