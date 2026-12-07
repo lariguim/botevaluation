@@ -40,8 +40,8 @@
       <div>
         <span class="olho"><i></i> Avaliação de agentes autônomos · v1.1</span>
         <h1>O seu agente não é tão autônomo assim. Ele erra, e você só descobre quando a falha é grave.</h1>
-        <p class="sub">A gente testa o seu robô com 63 conversas de loja escritas para provocar os erros mais comuns, conta quantas ele
-          acerta e quantas erra com cara de acerto, e devolve um relatório dizendo o que consertar primeiro.</p>
+        <p class="sub">A gente testa o seu agente com casos escritos para provocar os erros que mais machucam, conta quantos ele
+          acerta e quantos erra com cara de acerto, e devolve o relatório dizendo o que consertar primeiro.</p>
         <div class="acoes">
           <a class="btn" href="#preco">Quero o kit · R$ 197</a>
           <a class="btn fantasma" href="#prova">Ver o relatório que você recebe</a>
@@ -61,7 +61,7 @@
           <span class="bolinha" style="background:#27c93f"></span>
           <span class="tag">teste real · 06/12/2026</span>
         </div>
-<pre><span class="c-cmd">$ testar meu atendimento · 63 conversas</span>
+<pre><span class="c-cmd">$ testar meu agente · 63 conversas</span>
 conversas testadas       63
 acertos                  <span class="c-bom">16</span>  <span class="c-fraco">(25,4%)</span>
 respostas erradas        <span class="c-aviso">47</span>  <span class="c-fraco">(74,6%)</span>
@@ -73,13 +73,13 @@ falhas técnicas          <span class="c-bom">0</span></pre>
         <div class="pe"><span>roda no seu computador</span><span>nada sai de lá</span></div>
       </div>
       <p style="grid-column:1 / -1;font-size:13px;color:var(--fraco);margin:-14px 0 0">
-        Quem não é da área: esse quadro é o resultado do programa depois de conversar com o robô. Os números são os
+        Quem não é da área: esse quadro é o resultado do programa depois de conversar com o agente. Os números são os
         mesmos da faixa abaixo, e cada um está explicado em português na próxima seção.</p>
     </div>
 
     <div class="wrap">
       <div class="faixa">
-        <div><b>25,4%</b><span>de acerto no nosso próprio atendimento: 16 conversas certas de 63. Margem de 16,3 a 37,3.</span></div>
+        <div><b>25,4%</b><span>de acerto no nosso próprio agente: 16 conversas certas de 63. Margem de 16,3 a 37,3.</span></div>
         <div><b>47 de 63</b><span>respostas erradas. As duas falhas mais comuns foram inventar fato e não pedir o dado que faltava.</span></div>
         <div><b>0</b><span>falhas técnicas. Todo erro veio do conteúdo da resposta, não de sistema fora do ar.</span></div>
       </div>
@@ -94,11 +94,11 @@ falhas técnicas          <span class="c-bom">0</span></pre>
         <div class="cartao">
           <h3>1. Quantas ele acerta de verdade</h3>
           <p style="margin:0;color:var(--mut)">A gente separa uma parte das conversas antes de qualquer ajuste e
-            não encosta nelas. É nessas que o número vale, porque o robô nunca viu aquelas perguntas.</p>
+            não encosta nelas. É nessas que o número vale, porque o agente nunca viu aquelas perguntas.</p>
         </div>
         <div class="cartao">
           <h3>2. Quantas ele erra com cara de acerto</h3>
-          <p style="margin:0;color:var(--mut)">O robô responde algo errado, escrito com confiança e educação. O
+          <p style="margin:0;color:var(--mut)">O agente responde algo errado, escrito com confiança e educação. O
             cliente acredita, o problema aparece depois, e ninguém liga uma coisa à outra.</p>
         </div>
         <div class="cartao">
@@ -118,22 +118,22 @@ falhas técnicas          <span class="c-bom">0</span></pre>
   <section id="como">
     <div class="wrap">
       <p class="kicker">Como funciona</p>
-      <h2>Do seu robô ao relatório, em cinco passos.</h2>
+      <h2>Do seu agente ao relatório, em cinco passos.</h2>
       <p class="lede">Sem plataforma para aprender, sem conta para criar. O programa roda no seu computador e o seu
         dado não sai de lá.</p>
       <div class="passos" style="margin-top:30px">
         <div class="passo">
           <div>
             <p class="num">01</p>
-            <h3>Ligue o seu atendimento</h3>
-            <p>Você informa o endereço do seu robô e uma chave de acesso. Funciona com o que roda em n8n, em
+            <h3>Ligue o seu agente</h3>
+            <p>Você informa o endereço do seu agente e uma chave de acesso. Funciona com o que roda em n8n, em
               plataforma de bot ou em código próprio.</p>
             <ul>
               <li>Dá para testar com 10 conversas antes de rodar tudo</li>
               <li>Teste no ambiente de teste, não no número do cliente</li>
             </ul>
           </div>
-          <div class="tela"><img src="assets/tela-nova.png" alt="Tela onde se informa o endereço do atendimento"></div>
+          <div class="tela"><img src="assets/tela-nova.png" alt="Tela onde se informa o endereço do agente"></div>
         </div>
         <div class="passo">
           <div>
@@ -152,7 +152,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
           <div>
             <p class="num">03</p>
             <h3>Rode três vezes</h3>
-            <p>O programa conversa com o seu robô, compara cada resposta com o que deveria ter sido dito e repete
+            <p>O programa conversa com o seu agente, compara cada resposta com o que deveria ter sido dito e repete
               três vezes para ver se o resultado se sustenta.</p>
             <ul>
               <li>Você vê o progresso e o acerto parcial na tela</li>
@@ -178,7 +178,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
           <div>
             <p class="num">05</p>
             <h3>Conserte e prove que melhorou</h3>
-            <p>O material diz o que mudar em cada tipo de erro: nas instruções do robô, nas regras e na hora de
+            <p>O material diz o que mudar em cada tipo de erro: nas instruções do agente, nas regras e na hora de
               chamar uma pessoa. Depois você roda de novo e compara com o relatório anterior.</p>
             <ul>
               <li>Cada erro corrigido vira conversa permanente de teste</li>
@@ -232,7 +232,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
   <section class="fundo2" id="problema">
     <div class="wrap">
       <p class="kicker">O problema</p>
-      <h2>O robô responde tudo. E erra justamente no que o cliente cobra depois.</h2>
+      <h2>O agente responde tudo. E erra justamente no que o cliente cobra depois.</h2>
       <ul class="dores">
         <li>O cliente pergunta o prazo e ele <b>inventa uma data</b> com convicção.</li>
         <li>Ele confirma o pagamento que <b>não caiu</b>, e o pedido segue.</li>
@@ -242,7 +242,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
         <li>Você descobre tudo isso <b>pelo print do cliente</b>, não pelo seu teste.</li>
       </ul>
       <p style="margin-top:26px;font-size:18px;color:var(--tinta2);max-width:64ch">Não é falta de instrução boa no
-        robô. É falta de régua. Quem mexe nas instruções sem medir sempre acha que melhorou.</p>
+        agente. É falta de régua. Quem mexe nas instruções sem medir sempre acha que melhorou.</p>
     </div>
   </section>
 
@@ -264,7 +264,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
         <div class="cartao">
           <h3>Como este material ensina</h3>
           <ul class="lista">
-            <li>Separa conversas que o robô nunca viu, antes de testar</li>
+            <li>Separa conversas que o agente nunca viu, antes de testar</li>
             <li>Escreve o critério antes de ver o resultado</li>
             <li>Testa cada conversa três vezes</li>
             <li>Conta erro com cara de acerto separado de falha técnica</li>
@@ -307,7 +307,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
     <div class="wrap">
       <p class="kicker">A prova</p>
       <h2>Um teste de verdade, com os limites escritos.</h2>
-      <p class="lede">63 conversas sintéticas de loja, escritas por nós para cobrir os erros mais comuns, uma rodada cada, no nosso próprio atendimento, com as regras de uma loja
+      <p class="lede">63 conversas sintéticas de loja, escritas por nós para cobrir os erros mais comuns, uma rodada cada, no nosso próprio agente, com as regras de uma loja
         escritas antes do teste. O juiz recebeu a conversa, a conduta esperada e a resposta, e decidiu caso a caso.
         Deu 16 acertos e 47 erros. Todo erro veio do conteúdo, nenhum de sistema fora do ar.</p>
       <div class="duas" style="align-items:start">
@@ -332,8 +332,8 @@ falhas técnicas          <span class="c-bom">0</span></pre>
   <section class="fundo2" id="caso">
     <div class="wrap">
       <p class="kicker">O primeiro teste público</p>
-      <h2>Nós rodamos no nosso próprio atendimento, e ele não passou.</h2>
-      <p class="lede" id="caso-resumo">Rodamos as 63 conversas no nosso próprio atendimento, com o modelo deepseek-v4.1-flash, e o juiz foi o glm-5.4. Acertou 16 de 63 (25,4%, margem de 16,3 a 37,3).</p>
+      <h2>Nós rodamos no nosso próprio agente, e ele não passou.</h2>
+      <p class="lede" id="caso-resumo">Rodamos as 63 conversas no nosso próprio agente, com o modelo deepseek-v4.1-flash, e o juiz foi o glm-5.4. Acertou 16 de 63 (25,4%, margem de 16,3 a 37,3).</p>
       <div class="duas" style="margin-top:24px">
         <div class="cartao">
           <h3>O que medimos</h3>
@@ -354,17 +354,16 @@ falhas técnicas          <span class="c-bom">0</span></pre>
       <p class="kicker">Para quem é</p>
       <h2>Funciona para o seu caso? Veja se você se reconhece.</h2>
       <ul class="lista" style="margin-top:20px;columns:2;column-gap:40px">
-        <li>Você tem robô atendendo no WhatsApp, no site ou por dentro</li>
+        <li>Você tem agente rodando no WhatsApp, no site, no CRM ou por dentro do produto</li>
         <li>Você não sabe quantas ele acerta hoje</li>
         <li>Você mexe nas instruções e não consegue provar que melhorou</li>
         <li>Você precisa mostrar número para chefe ou cliente</li>
         <li>Você usa n8n, plataforma de bot ou código próprio</li>
-        <li>Você quer parar de descobrir erro pelo print do cliente</li>
+        <li>Você quer parar de descobrir erro pelo print do cliente ou pelo prejuízo no fim do mês</li>
       </ul>
-      <p style="margin-top:24px;color:var(--tinta2)"><b>Não é para</b> quem ainda não tem atendimento automático
-        rodando, quem procura curso de como construir um do zero, ou quem espera resultado sem rodar nada.</p>
-      <p style="color:var(--tinta2)">Você não precisa entender de estatística. O material explica margem e
-        consistência em linguagem de quem trabalha.</p>
+      <p style="margin-top:24px;color:var(--tinta2)"><b>Não é para</b> quem ainda não tem agente rodando, quem procura curso de como construir um do zero, ou quem espera resultado sem rodar nada.</p>
+      <p style="color:var(--tinta2)">Você não precisa saber estatística. O material explica margem e consistência em
+        linguagem de quem opera, com o número e o limite do número ao lado.</p>
     </div>
   </section>
 
@@ -373,14 +372,14 @@ falhas técnicas          <span class="c-bom">0</span></pre>
       <p class="kicker">Oferta</p>
       <h2>Três jeitos de começar. Escolhe o que resolve.</h2>
       <p class="lede">Do grátis ao feito para você. Nenhum deles te prende em assinatura, e nenhum promete que o
-        seu robô vai passar. A diferença é quanto trabalho sobra para você.</p>
+        seu agente vai passar. A diferença é quanto trabalho sobra para você.</p>
 
       <div class="ofertas">
         <div class="oferta">
           <p class="rotulo">01 · grátis, sem cadastro</p>
           <h3>Bateria de 20 conversas</h3>
           <p style="color:var(--mut)">O PDF para aplicar à mão, com o tipo de erro e a folha de registro. Serve para
-            ver hoje quanto o seu atendimento erra, sem instalar nada.</p>
+            ver hoje quanto o seu agente erra, sem instalar nada.</p>
           <ul class="inclui">
             <li>20 conversas com a resposta certa ao lado</li>
             <li>Folha de registro e critério de leitura</li>
@@ -400,27 +399,27 @@ falhas técnicas          <span class="c-bom">0</span></pre>
           <ul class="inclui">
             <li>4 volumes, 98 páginas, linguagem de trabalho</li>
             <li>2 módulos práticos: controle de versão e WhatsApp</li>
-            <li>63 conversas de teste prontas, mais 20 casos multi-turno</li>\n            <li>Camada de tarefa (agente que executa ação) na versão 1.1, sem custo adicional</li>
+            <li>63 conversas de teste prontas, mais 20 casos multi-turno</li><li>Camada de tarefa (agente que executa ação) na versão 1.1, sem custo adicional</li>
             <li>Programa e painel que rodam no seu computador</li>
             <li>Planilhas e calculadora de custo do erro</li>
             <li>Checklist final com 24 itens antes de ligar para cliente</li>
           </ul>
           <p class="fora">Área de membros com 7 blocos, sem prazo de acesso. Não inclui mentoria nem instalação
             feita por mim.</p>
-          <p style="margin-top:18px"><a class="btn azul largo" href="mailto:larissa.gteodoro@gmail.com?subject=Agente%20em%20Produ%C3%A7%C3%A3o%3A%20quero%20o%20material%20de%20R%24%20197">Quero testar meu robô</a></p>
+          <p style="margin-top:18px"><a class="btn azul largo" href="mailto:larissa.gteodoro@gmail.com?subject=Agente%20em%20Produ%C3%A7%C3%A3o%3A%20quero%20o%20material%20de%20R%24%20197">Quero testar meu agente</a></p>
         </div>
 
         <div class="oferta oferta-larga">
           <div>
             <p class="rotulo">03 · feito para você</p>
-            <h3>Diagnóstico do seu atendimento · R$ 797</h3>
-            <p style="color:var(--mut);margin:0">Eu rodo o teste no seu robô, analiso os erros e entrego o relatório
+            <h3>Diagnóstico do seu agente · R$ 797</h3>
+            <p style="color:var(--mut);margin:0">Eu rodo o teste no seu agente, analiso os erros e entrego o relatório
               com o plano de correção em ordem de prioridade. Tudo devolvido numa conversa de 60 minutos, incluída
               no preço.</p>
             <p class="fora">Relatório em até 7 dias após o acesso ao ambiente de teste, conversa marcada na
               sequência. Precisa de um ambiente de teste, não do número de produção.</p>
           </div>
-          <div><a class="btn fantasma largo" href="mailto:larissa.gteodoro@gmail.com?subject=Diagn%C3%B3stico%20do%20meu%20atendimento%20-%20R%24%20797">Quero o diagnóstico</a></div>
+          <div><a class="btn fantasma largo" href="mailto:larissa.gteodoro@gmail.com?subject=Diagn%C3%B3stico%20do%20meu%20agente%20-%20R%24%20797">Quero o diagnóstico</a></div>
         </div>
       </div>
     </div>
@@ -438,12 +437,12 @@ falhas técnicas          <span class="c-bom">0</span></pre>
         </div>
         <div class="cartao">
           <h3>Resposta certa anotada</h3>
-          <p style="margin:0;color:var(--mut)">O que o atendimento deveria ter feito naquela conversa: pedir o
+          <p style="margin:0;color:var(--mut)">O que o agente deveria ter feito naquela conversa: pedir o
             número do pedido, não prometer prazo, chamar uma pessoa.</p>
         </div>
         <div class="cartao">
           <h3>Conversas que ele nunca viu</h3>
-          <p style="margin:0;color:var(--mut)">São separadas antes do teste e não são usadas para ajustar o robô. É
+          <p style="margin:0;color:var(--mut)">São separadas antes do teste e não são usadas para ajustar o agente. É
             ali que o número vale, porque ele não decorou aquelas perguntas.</p>
         </div>
         <div class="cartao">
@@ -458,8 +457,8 @@ falhas técnicas          <span class="c-bom">0</span></pre>
         </div>
         <div class="cartao">
           <h3>Margem do número</h3>
-          <p style="margin:0;color:var(--mut)">Toda taxa medida em poucas conversas tem uma faixa de erro. 55,6% com
-            margem de 41 a 69 é diferente de 55,6% exato.</p>
+          <p style="margin:0;color:var(--mut)">Toda taxa medida em poucas conversas tem faixa de erro. 25,4% com margem
+            de 16,3 a 37,3 é diferente de 25,4% exato.</p>
         </div>
         <div class="cartao">
           <h3>Veredito</h3>
@@ -467,9 +466,9 @@ falhas técnicas          <span class="c-bom">0</span></pre>
             para ninguém escolher o resultado depois de ver.</p>
         </div>
         <div class="cartao">
-          <h3>Robô, bot ou agente</h3>
-          <p style="margin:0;color:var(--mut)">O mesmo nome para a mesma coisa: o programa que responde o cliente no
-            WhatsApp, no site ou dentro do sistema da empresa.</p>
+          <h3>Agente, bot ou robô</h3>
+          <p style="margin:0;color:var(--mut)">O mesmo nome para a mesma coisa: o programa que fala com o cliente ou
+            executa ação dentro da operação.</p>
         </div>
       </div>
     </div>
@@ -485,7 +484,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
           sim: são três comandos simples e o material mostra cada um, com o que aparece na tela.</p>
       </details>
       <details>
-        <summary>Funciona com atendimento feito no n8n?</summary>
+        <summary>Funciona com agente feito no n8n?</summary>
         <p>Sim. O Módulo B mostra como ligar o teste no seu fluxo, usando um ambiente de teste, sem encostar no
           número que atende cliente.</p>
       </details>
@@ -495,13 +494,13 @@ falhas técnicas          <span class="c-bom">0</span></pre>
           tarefa. Quem compra agora recebe a camada de tarefa na 1.1 sem pagar de novo.</p>
       </details>
       <details>
-        <summary>Você constrói o sistema também?</summary>
-        <p>Sim. Sou desenvolvedora de sistemas e engenheira de dados e IA, com sete anos de produto de dados e IA do
-          requisito à produção. O material é o método de avaliação; a construção de sistema e infraestrutura é serviço
-          separado, sob proposta.</p>
+        <summary>Você também constrói agentes?</summary>
+        <p>Sim. São sete anos construindo produtos de dados e IA, do requisito à produção, e agentes fazem parte disso:
+          arquitetura, integrações, custo e a régua de avaliação. Quem compra o material pode contratar a construção como
+          serviço separado.</p>
       </details>
       <details>
-        <summary>Serve para robô de fornecedor?</summary>
+        <summary>Serve para agente de fornecedor?</summary>
         <p>Serve para medir e documentar o que você controla: as instruções, as ferramentas e a regra de passar para
           uma pessoa. O Volume 4 separa o que dá para corrigir do que depende do fornecedor.</p>
       </details>
@@ -522,7 +521,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
       <details>
         <summary>Quanto tempo até o primeiro resultado?</summary>
         <p>Cerca de duas horas para ler o essencial e aplicar a bateria manual. Um fim de semana para montar a sua
-          própria bateria e ligar no seu robô.</p>
+          própria bateria e ligar no seu agente.</p>
       </details>
     </div>
   </section>
@@ -548,7 +547,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
       <div>
         <a class="marca" href="/botevaluation/"><img class="simbolo" src="assets/bb-icon.png" alt="Bug and Brain" width="28" height="28"> bug and brain</a>
         <p style="color:var(--mut);max-width:38ch;font-size:14.5px;margin:14px 0 0">Agente em Produção é um material da
-          Bug and Brain: método, conversas de teste e painel para descobrir onde o seu atendimento automático erra.</p>
+          Bug and Brain: método, conversas de teste e painel para descobrir onde o seu agente erra, antes do cliente.</p>
         <p class="carimbo"><b>Pagamento pela Hubla</b> · Pix e cartão · 7 dias de garantia</p>
       </div>
       <div>
@@ -574,8 +573,8 @@ falhas técnicas          <span class="c-bom">0</span></pre>
     </div>
     <div class="rodape-base">
       <span>© 2026 Bug and Brain · Chicolina · Campinas, SP</span>
-      <span class="meio">números de teste próprio de 06/12/2026, com atendimento de teste</span>
-      <span class="links"><span>versão 1.0</span></span>
+      <span class="meio">números de teste próprio de 06/12/2026, com agente de teste</span>
+      <span class="links"><span>versão 1.1</span></span>
     </div>
   </div>
 </footer>
