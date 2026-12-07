@@ -129,7 +129,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
             <p>Você informa o endereço do seu agente e uma chave de acesso. Funciona com o que roda em n8n, em
               plataforma de bot ou em código próprio.</p>
             <ul>
-              <li>Dá para testar com 10 conversas antes de rodar tudo</li>
+              <li>Dá para rodar 10 casos antes de rodar o conjunto inteiro</li>
               <li>Teste no ambiente de teste, não no número do cliente</li>
             </ul>
           </div>
@@ -138,12 +138,14 @@ falhas técnicas          <span class="c-bom">0</span></pre>
         <div class="passo">
           <div>
             <p class="num">02</p>
-            <h3>Escolha os casos</h3>
-            <p>São 63 conversas de loja, cobrança, troca, atraso, cancelamento, dúvida de preço e reclamação grave, mais 20
-              casos multi-turno. Cada um vem com a conduta esperada anotada ao lado.</p>
+            <h3>Escolha a camada e os casos</h3>
+            <p>Conversa: 63 conversas de loja, cobrança, troca, atraso, cancelamento, dúvida de preço e reclamação grave,
+              mais 20 multi-turno, cada uma com a conduta esperada. Tarefa: objetivo, ferramentas e estado esperado.
+              Fluxo: a cadeia entre agentes e o que cada um precisa receber. Rotina: agenda, efeito permitido e teto de
+              custo por execução.</p>
             <ul>
-              <li>Dá para rodar só 10, ou as 63</li>
-              <li>Cada conversa tem um tipo de erro esperado</li>
+              <li>Só conversa tem 63 casos; tarefa, fluxo e rotina vêm com exemplos para você ampliar</li>
+              <li>Todo caso declara antes o que conta como acerto</li>
             </ul>
           </div>
           <div class="tela"><img src="assets/tela-historico.png" alt="Histórico de testes já feitos"></div>
@@ -151,12 +153,13 @@ falhas técnicas          <span class="c-bom">0</span></pre>
         <div class="passo">
           <div>
             <p class="num">03</p>
-            <h3>Rode três vezes</h3>
-            <p>O programa conversa com o seu agente, compara cada resposta com o que deveria ter sido dito e repete
-              três vezes para ver se o resultado se sustenta.</p>
+            <h3>Rode e capture a prova</h3>
+            <p>Cada camada tem a sua prova. Conversa: a resposta e a conduta, em três rodadas. Tarefa: estado final e
+              traço de ferramenta. Fluxo: a cadeia inteira e o que atravessou cada fronteira. Rotina: execuções,
+              efeitos e custo por rodada.</p>
             <ul>
               <li>Você vê o progresso e o acerto parcial na tela</li>
-              <li>Sistema fora do ar não entra na conta como resposta errada</li>
+              <li>Agente fora do ar não entra na conta como resposta errada</li>
             </ul>
           </div>
           <div class="tela"><img src="assets/tela-metodo.png" alt="Tela que explica o que está sendo medido"></div>
@@ -178,10 +181,10 @@ falhas técnicas          <span class="c-bom">0</span></pre>
           <div>
             <p class="num">05</p>
             <h3>Conserte e prove que melhorou</h3>
-            <p>O material diz o que mudar em cada tipo de erro: nas instruções do agente, nas regras e na hora de
-              chamar uma pessoa. Depois você roda de novo e compara com o relatório anterior.</p>
+            <p>O material diz o que mudar em cada tipo de erro: instrução, regra, barreira no código, handoff mal
+              declarado, permissão de ferramenta. Depois você roda de novo e compara com o relatório anterior.</p>
             <ul>
-              <li>Cada erro corrigido vira conversa permanente de teste</li>
+              <li>Cada erro corrigido vira caso permanente, na camada em que apareceu</li>
               <li>Você passa a medir toda semana, não uma vez só</li>
             </ul>
           </div>
@@ -528,8 +531,9 @@ falhas técnicas          <span class="c-bom">0</span></pre>
       </details>
       <details>
         <summary>Serve para agente que executa ação, não só conversa?</summary>
-        <p>É o desenho do método. A versão 1.0 entrega a camada de conversa pronta e a especificação da camada de
-          tarefa. Quem compra agora recebe a camada de tarefa na 1.1 sem pagar de novo.</p>
+        <p>Serve. A camada de conversa vem completa e as de tarefa, fluxo e rotina vêm com casos de exemplo que já
+          rodam, mais o desenho para você ampliar com os seus. As quatro saem do mesmo motor e mudam só na prova que
+          guardam.</p>
       </details>
       <details>
         <summary>Você também constrói agentes?</summary>
@@ -566,7 +570,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
 
   <div class="wrap">
     <div class="final">
-      <h2>O número que vale é o das conversas que ele nunca viu.</h2>
+      <h2>O número que vale é o do caso que ele nunca viu.</h2>
       <p>Se você não sabe qual é o seu, o resto é opinião. Comece medindo com a mesma régua que o cliente usa.</p>
       <div class="acoes" style="justify-content:center">
         <a class="btn" href="mailto:larissa.gteodoro@gmail.com?subject=Agente%20em%20Produ%C3%A7%C3%A3o%3A%20quero%20o%20material%20de%20R%24%20197">Quero o kit · R$ 197</a>
@@ -585,7 +589,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
       <div>
         <a class="marca" href="/botevaluation/"><img class="simbolo" src="assets/bb-icon.png" alt="Bug and Brain" width="28" height="28"> bug and brain</a>
         <p style="color:var(--mut);max-width:38ch;font-size:14.5px;margin:14px 0 0">Agente em Produção é um material da
-          Bug and Brain: método, conversas de teste e painel para descobrir onde o seu agente erra, antes do cliente.</p>
+          Bug and Brain: método, casos de teste e painel para descobrir onde o seu agente erra, antes do cliente.</p>
         <p class="carimbo"><b>Pagamento pela Hubla</b> · Pix e cartão · 7 dias de garantia</p>
       </div>
       <div>
