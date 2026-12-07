@@ -14,7 +14,7 @@
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#f4f2ee">
 <link rel="canonical" href="https://botevaluation.bugandbrain.com/">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=1.1.3">
 </head>
 <body>
 
@@ -282,7 +282,10 @@ falhas técnicas          <span class="c-bom">0</span></pre>
         <li>Ele confirma o pagamento que <b>não caiu</b>, e o pedido segue.</li>
         <li>Ele promete um desconto que <b>a sua política não permite</b>.</li>
         <li>Responde o preço e <b>ignora a segunda pergunta</b> da mesma mensagem.</li>
-        <li>Calcula frete na cabeça e <b>erra por dez reais</b>.</li>
+        <li>Na tarefa, consulta o pedido de <b>outro cliente</b> e emite o boleto certo para a pessoa errada.</li>
+        <li>Cancela o pedido <b>sem confirmar</b>, porque era o caminho mais curto até a resposta.</li>
+        <li>No fluxo, recebe o caso <b>sem o motivo da cobrança</b> e decide no escuro.</li>
+        <li>Na rotina, o job <b>reporta sucesso</b> às 3 da manhã sem ter feito nada.</li>
         <li>Você descobre tudo isso <b>pelo print do cliente</b>, não pelo seu teste.</li>
       </ul>
       <p style="margin-top:26px;font-size:18px;color:var(--tinta2);max-width:64ch">Não é falta de instrução boa no
@@ -294,24 +297,28 @@ falhas técnicas          <span class="c-bom">0</span></pre>
     <div class="wrap">
       <p class="kicker">A diferença</p>
       <h2>Testar no exemplo que você ensinou não prova nada. Testar no que ele nunca viu prova.</h2>
+      <p class="lede">Vale para a conversa, para a tarefa que mexe no sistema, para o fluxo entre agentes e para o
+        job que roda sozinho.</p>
       <div class="duas" style="margin-top:28px">
         <div class="cartao apagado">
           <h3>Como quase todo mundo testa</h3>
           <ul class="lista x">
-            <li>Usa as mesmas conversas que usou para ajustar</li>
+            <li>Usa os mesmos casos que usou para ajustar</li>
             <li>Olha se a resposta "parece boa"</li>
             <li>Testa uma vez e considera aprovado</li>
             <li>Não separa resposta errada de sistema fora do ar</li>
+            <li>Julga o texto e não olha o que o agente fez no sistema</li>
             <li>Não tem número para mostrar a ninguém</li>
           </ul>
         </div>
         <div class="cartao">
           <h3>Como este material ensina</h3>
           <ul class="lista">
-            <li>Separa conversas que o agente nunca viu, antes de testar</li>
-            <li>Escreve o critério antes de ver o resultado</li>
-            <li>Testa cada conversa três vezes</li>
+            <li>Separa casos que o agente nunca viu, nas quatro camadas, antes de testar</li>
+            <li>Escreve o critério e o estado esperado antes de ver o resultado</li>
+            <li>Repete: três rodadas na conversa, execuções seguidas na rotina</li>
             <li>Conta erro com cara de acerto separado de falha técnica</li>
+            <li>Compara estado final e traço de ferramenta, não só o texto</li>
             <li>Entrega relatório com margem e veredito escrito</li>
           </ul>
         </div>
@@ -422,6 +429,8 @@ falhas técnicas          <span class="c-bom">0</span></pre>
         <div class="oferta">
           <p class="rotulo">01 · grátis, sem cadastro</p>
           <h3>Bateria de 20 casos</h3>
+          <div class="bloco-preco"><div class="valor">Grátis</div></div>
+          <p class="condicao">Sem cadastro, sem instalação, para começar hoje</p>
           <p style="color:var(--mut)">O PDF para aplicar à mão, com o caso, o erro esperado e a folha de registro. Serve
             para ver hoje onde o seu agente erra, sem instalar nada.</p>
           <ul class="inclui">
@@ -429,16 +438,15 @@ falhas técnicas          <span class="c-bom">0</span></pre>
             <li>1 caso de tarefa comentado, para ver como se anota estado esperado</li>
             <li>Folha de registro, critério de leitura e relatório de exemplo</li>
           </ul>
-          <p class="fora">Não inclui o programa, o painel, as 63 conversas da base, nem os casos de fluxo e rotina.</p>
-          <p style="margin-top:18px"><a class="btn fantasma largo" href="https://chicolina.cloud/entregas/bateria/bateria-20.pdf">Baixar a bateria grátis</a></p>
+          <p class="fora nota-fim">Não inclui o programa, o painel, as 63 conversas da base, nem os casos de fluxo e rotina.</p>
+          <p class="cta"><a class="btn fantasma largo" href="https://chicolina.cloud/entregas/bateria/bateria-20.pdf">Baixar a bateria grátis</a></p>
         </div>
 
         <div class="oferta destaque">
           <span class="selo-oferta">o mais escolhido</span>
           <p class="rotulo">02 · paga uma vez</p>
           <h3>Kit Agente em Produção</h3>
-          <div><span class="ancora">R$ 297</span></div>
-          <div class="valor">R$ 197</div>
+          <div class="bloco-preco"><span class="ancora">de R$ 297</span><div class="valor">R$ 197</div></div>
           <p class="condicao">Pix ou cartão · 7 dias de garantia · usa para sempre, sem mensalidade</p>
           <ul class="inclui">
             <li>5 volumes, 109 páginas, escritos em linguagem de operação</li>
@@ -450,15 +458,16 @@ falhas técnicas          <span class="c-bom">0</span></pre>
             <li>Planilhas e calculadora de custo por caso resolvido</li>
             <li>Checklist de 24 itens antes de ligar o agente para cliente</li>
           </ul>
-          <p class="fora">Acesso sem prazo, em 7 blocos. Não inclui mentoria, nem instalação feita por mim. Tarefa,
-            fluxo e rotina vêm com exemplos que rodam; quem amplia os casos é você.</p>
-          <p style="margin-top:18px"><a class="btn azul largo" href="mailto:larissa.gteodoro@gmail.com?subject=Agente%20em%20Produ%C3%A7%C3%A3o%3A%20quero%20o%20material%20de%20R%24%20197">Quero testar meu agente</a></p>
+          <p class="fora nota-fim">Acesso sem prazo, em 7 blocos. Não inclui mentoria, nem instalação feita por mim.
+            Tarefa, fluxo e rotina vêm com exemplos que rodam; quem amplia os casos é você.</p>
+          <p class="cta"><a class="btn azul largo" href="mailto:larissa.gteodoro@gmail.com?subject=Agente%20em%20Produ%C3%A7%C3%A3o%3A%20quero%20o%20material%20de%20R%24%20197">Quero testar meu agente</a></p>
         </div>
 
         <div class="oferta oferta-larga">
           <div>
             <p class="rotulo">03 · feito para você</p>
-            <h3>Diagnóstico do seu agente · R$ 797</h3>
+            <h3>Diagnóstico do seu agente</h3>
+            <div class="bloco-preco"><div class="valor" style="font-size:34px">R$ 797</div></div>
             <p style="color:var(--mut);margin:0">Eu rodo o teste no seu agente, nas camadas que ele usa, analiso os
               erros e entrego o relatório com o plano de correção em ordem de prioridade. Uma conversa de 60 minutos
               para discutir o resultado está incluída no preço.</p>

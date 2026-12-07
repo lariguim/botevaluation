@@ -154,9 +154,12 @@ h2{font-size:clamp(26px,3.2vw,40px);max-width:24ch;margin-bottom:16px}
 .assinatura a{color:var(--tinta2)}
 
 /* ofertas */
-.ofertas{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.ofertas{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
 @media(max-width:900px){.ofertas{grid-template-columns:1fr}}
-.oferta{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:26px;position:relative}
+.oferta{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:26px;position:relative;display:flex;flex-direction:column}
+.oferta .bloco-preco{margin:2px 0 10px;min-height:64px;display:flex;flex-direction:column;justify-content:flex-end}
+.oferta .cta{margin-top:auto;padding-top:20px}
+.oferta .nota-fim{margin:10px 0 0}
 .oferta.destaque{border-color:var(--tinta);box-shadow:var(--sombra)}
 .selo-oferta{position:absolute;top:-12px;left:24px;background:var(--tinta);color:var(--papel);
   font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;
@@ -164,14 +167,15 @@ h2{font-size:clamp(26px,3.2vw,40px);max-width:24ch;margin-bottom:16px}
 .rotulo{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--fraco);
   margin-bottom:10px}
 .oferta h3{font-size:20px;margin-bottom:10px}
-.ancora{color:var(--fraco);text-decoration:line-through;font-size:18px}
+.ancora{color:var(--fraco);text-decoration:line-through;font-size:15px;letter-spacing:0;margin-bottom:2px}
 .valor{font-size:44px;letter-spacing:-.04em;font-weight:680;line-height:1;margin:6px 0 4px;font-variant-numeric:tabular-nums}
 .condicao{font-size:13.5px;color:var(--fraco);margin-bottom:16px}
 .inclui{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--linha)}
 .inclui li{position:relative;padding:6px 0 6px 22px;font-size:14.5px;color:var(--tinta2)}
 .inclui li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
 .fora{font-size:12.5px;color:var(--fraco);margin-top:12px}
-.oferta-larga{grid-column:1 / -1;display:grid;grid-template-columns:1.4fr .6fr;gap:26px;align-items:center}
+.oferta-larga{grid-column:1 / -1;display:grid;grid-template-columns:1.5fr .5fr;gap:26px;align-items:center}
+.oferta-larga .cta{margin:0;padding:0;text-align:right}
 @media(max-width:900px){.oferta-larga{grid-template-columns:1fr}}
 
 /* dúvidas */
