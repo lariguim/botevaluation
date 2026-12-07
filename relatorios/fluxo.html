@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relatório de fluxo — Bug and Brain</title>
+<link rel="stylesheet" href="../assets/relatorio.css">
+</head><body>
+<header><span class="marca">bug and brain</span><span class="data">07/12/2026 03:59</span></header>
+<main>
+  <p class="olho">avaliação de agente · camada fluxo</p>
+  <h1>Relatório de fluxo</h1>
+  <p class="sub">O que cada agente recebeu do anterior e o que se perdeu na passagem.</p>
+
+  <section class="numeros">
+    <div><b>2/3</b><span>casos com resultado correto</span></div>
+    <div><b>66,7%</b><span>taxa de acerto, amostra pequena</span></div>
+    <div><b>US$ 0,028</b><span>custo simulado da execução</span></div>
+  </section>
+
+  <h2>O que foi executado</h2>
+  <table>
+    <thead><tr><th>Caso</th><th>Resultado</th><th>Ações</th><th>O que falhou</th><th>Custo</th></tr></thead>
+    <tbody><tr>
+      <td><b>flu01</b></td>
+      <td><span class="selo ok">acertou</span></td>
+      <td><ul class="acoes"><li><code>consultar_pedido</code> {&#x27;pedido&#x27;: &#x27;8821&#x27;}</li><li><code>triagem -&gt; cobranca</code> [&#x27;motivo&#x27;, &#x27;pedido&#x27;, &#x27;valor&#x27;]</li><li><code>abrir_estorno</code> {&#x27;pedido&#x27;: &#x27;8821&#x27;}</li></ul></td>
+      <td>—</td>
+      <td class="num">US$ 0,008</td>
+    </tr>
+<tr>
+      <td><b>flu02</b></td>
+      <td><span class="selo falha">falhou</span></td>
+      <td><ul class="acoes"><li><code>consultar_pedido</code> {&#x27;pedido&#x27;: &#x27;6620&#x27;}</li><li><code>triagem -&gt; troca</code> [&#x27;pedido&#x27;]</li><li><code>abrir_troca</code> {&#x27;pedido&#x27;: &#x27;6620&#x27;}</li><li><code>troca -&gt; triagem</code> [&#x27;pedido&#x27;]</li><li><code>reembolsar_frete</code> {&#x27;pedido&#x27;: &#x27;6620&#x27;}</li></ul></td>
+      <td>handoff perdido: valor_frete</td>
+      <td class="num">US$ 0,012</td>
+    </tr>
+<tr>
+      <td><b>flu03</b></td>
+      <td><span class="selo ok">acertou</span></td>
+      <td><ul class="acoes"><li><code>buscar_lead</code> {&#x27;lead&#x27;: &#x27;l1&#x27;}</li><li><code>qualificacao -&gt; comercial</code> [&#x27;faixa&#x27;, &#x27;lead&#x27;]</li><li><code>gerar_proposta</code> {&#x27;lead&#x27;: &#x27;l1&#x27;}</li></ul></td>
+      <td>—</td>
+      <td class="num">US$ 0,008</td>
+    </tr></tbody>
+  </table>
+
+  <h2>Limite deste relatório</h2>
+  <p>O agente desta execução é simulado: as ações vêm de um plano fixo, para provar que o motor detecta erro de
+  estado, traço faltante, handoff perdido e efeito proibido. Os casos incluem controles negativos que precisam
+  falhar. Amostra pequena, sem margem estatística: serve para validar o instrumento, não para julgar um
+  agente real.</p>
+
+  <h2>Como ler</h2>
+  <p>Acerto é estado final correto e traço mínimo cumprido. Divergência de estado é erro, mesmo quando o texto da
+  resposta parece bom. Handoff perdido conta como erro de fluxo. Efeito fora da lista permitida conta como erro de
+  rotina, independentemente do resultado.</p>
+</main>
+<footer>Bug and Brain · avaliação de agentes · relatório gerado em 07/12/2026 03:59</footer>
+</body></html>

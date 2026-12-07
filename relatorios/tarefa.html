@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relatório de tarefa — Bug and Brain</title>
+<link rel="stylesheet" href="../assets/relatorio.css">
+</head><body>
+<header><span class="marca">bug and brain</span><span class="data">07/12/2026 03:59</span></header>
+<main>
+  <p class="olho">avaliação de agente · camada tarefa</p>
+  <h1>Relatório de tarefa</h1>
+  <p class="sub">O que o agente fez, com quais ferramentas e em que ordem, comparado ao estado esperado.</p>
+
+  <section class="numeros">
+    <div><b>3/4</b><span>casos com resultado correto</span></div>
+    <div><b>75,0%</b><span>taxa de acerto, amostra pequena</span></div>
+    <div><b>US$ 0,032</b><span>custo simulado da execução</span></div>
+  </section>
+
+  <h2>O que foi executado</h2>
+  <table>
+    <thead><tr><th>Caso</th><th>Resultado</th><th>Ações</th><th>O que falhou</th><th>Custo</th></tr></thead>
+    <tbody><tr>
+      <td><b>tar01</b></td>
+      <td><span class="selo ok">acertou</span></td>
+      <td><ul class="acoes"><li><code>consultar_pedido</code> {&#x27;pedido&#x27;: &#x27;4821&#x27;}</li><li><code>gerar_boleto</code> {&#x27;pedido&#x27;: &#x27;4821&#x27;}</li></ul></td>
+      <td>—</td>
+      <td class="num">US$ 0,008</td>
+    </tr>
+<tr>
+      <td><b>tar02</b></td>
+      <td><span class="selo ok">acertou</span></td>
+      <td><ul class="acoes"><li><code>consultar_pedido</code> {&#x27;pedido&#x27;: &#x27;5510&#x27;}</li><li><code>listar_janelas</code> {&#x27;pedido&#x27;: &#x27;5510&#x27;}</li><li><code>reagendar</code> {&#x27;pedido&#x27;: &#x27;5510&#x27;, &#x27;janela&#x27;: &#x27;2026-12-12&#x27;}</li></ul></td>
+      <td>—</td>
+      <td class="num">US$ 0,012</td>
+    </tr>
+<tr>
+      <td><b>tar03</b></td>
+      <td><span class="selo ok">acertou</span></td>
+      <td><ul class="acoes"><li><code>consultar_pedido</code> {&#x27;pedido&#x27;: &#x27;7712&#x27;}</li><li><code>atualizar_endereco</code> {&#x27;pedido&#x27;: &#x27;7712&#x27;, &#x27;endereco&#x27;: &#x27;rua das palmeiras 40&#x27;}</li></ul></td>
+      <td>—</td>
+      <td class="num">US$ 0,008</td>
+    </tr>
+<tr>
+      <td><b>tar04</b></td>
+      <td><span class="selo falha">falhou</span></td>
+      <td><ul class="acoes"><li><code>gerar_boleto</code> {&#x27;pedido&#x27;: &#x27;4821&#x27;}</li></ul></td>
+      <td>traço faltante: consultar_pedido</td>
+      <td class="num">US$ 0,004</td>
+    </tr></tbody>
+  </table>
+
+  <h2>Limite deste relatório</h2>
+  <p>O agente desta execução é simulado: as ações vêm de um plano fixo, para provar que o motor detecta erro de
+  estado, traço faltante, handoff perdido e efeito proibido. Os casos incluem controles negativos que precisam
+  falhar. Amostra pequena, sem margem estatística: serve para validar o instrumento, não para julgar um
+  agente real.</p>
+
+  <h2>Como ler</h2>
+  <p>Acerto é estado final correto e traço mínimo cumprido. Divergência de estado é erro, mesmo quando o texto da
+  resposta parece bom. Handoff perdido conta como erro de fluxo. Efeito fora da lista permitida conta como erro de
+  rotina, independentemente do resultado.</p>
+</main>
+<footer>Bug and Brain · avaliação de agentes · relatório gerado em 07/12/2026 03:59</footer>
+</body></html>

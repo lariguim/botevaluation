@@ -138,9 +138,9 @@ falhas técnicas          <span class="c-bom">0</span></pre>
         <div class="passo">
           <div>
             <p class="num">02</p>
-            <h3>Escolha as conversas</h3>
-            <p>São 63 conversas de loja: cobrança, troca, atraso, cancelamento, dúvida de preço e reclamação grave.
-              Cada uma vem com a resposta certa anotada ao lado.</p>
+            <h3>Escolha os casos</h3>
+            <p>São 63 conversas de loja, cobrança, troca, atraso, cancelamento, dúvida de preço e reclamação grave, mais 20
+              casos multi-turno. Cada um vem com a conduta esperada anotada ao lado.</p>
             <ul>
               <li>Dá para rodar só 10, ou as 63</li>
               <li>Cada conversa tem um tipo de erro esperado</li>
@@ -165,8 +165,8 @@ falhas técnicas          <span class="c-bom">0</span></pre>
           <div>
             <p class="num">04</p>
             <h3>Leia o relatório</h3>
-            <p>Sai um documento por teste, com o veredito, a margem do número, as conversas que erraram e o que
-              fazer primeiro. É o documento que você mostra para o chefe ou para o cliente.</p>
+            <p>Sai um documento por execução, no formato da camada avaliada: conversa, tarefa, fluxo ou rotina. Veredito,
+              margem, o que errou e o que fazer primeiro. É o que você mostra para o chefe ou para o cliente.</p>
             <ul>
               <li>Diz se pode ir para produção, e por quê</li>
               <li>Guarda o histórico para comparar depois</li>
@@ -194,9 +194,10 @@ falhas técnicas          <span class="c-bom">0</span></pre>
   <section id="camadas">
     <div class="wrap">
       <p class="kicker">O que é avaliado</p>
-      <h2>Agente não é só conversa. A régua também não é.</h2>
+      <h2>Agente não é só conversa. A régua e o relatório também não.</h2>
       <p class="lede">A maior parte do mercado avalia texto. Agente erra no que faz: consulta o pedido errado, cancela
-        sem confirmar, inventa status para não travar. Por isso o método tem três camadas, e a prova muda em cada uma.</p>
+        sem confirmar, inventa status para não travar, roda job de madrugada e cobra duas vezes. Por isso o método tem
+        quatro camadas, e a prova muda em cada uma.</p>
       <div class="passos" style="margin-top:26px">
         <div class="passo">
           <div>
@@ -224,6 +225,43 @@ falhas técnicas          <span class="c-bom">0</span></pre>
               outro, que é onde o erro costuma desaparecer.</p>
             <ul><li>Roteiro de medição escrito, para quem já opera time de agentes</li><li>Prova: cadeia inteira, com o que cada um recebeu</li></ul>
           </div>
+        </div>
+        <div class="passo">
+          <div>
+            <p class="num">04</p>
+            <h3>Rotina</h3>
+            <p>Agente que roda sozinho, por agenda ou por gatilho. O acerto é entregar o que prometeu, na cadência certa,
+              sem efeito colateral, com custo por execução declarado.</p>
+            <ul><li>Histórico de execuções, efeito no sistema e custo por rodada</li><li>Prova: log datado, estado antes e depois, gasto real</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin-top:56px;font-size:clamp(22px,2.4vw,28px)">Quatro tipos de relatório</h3>
+      <p class="lede">O documento muda conforme o que você está avaliando, porque a prova é diferente em cada caso.
+        Os três de agente que age já rodam e você pode abrir agora: <a href="relatorios/tarefa.html">tarefa</a>,
+        <a href="relatorios/fluxo.html">fluxo</a> e <a href="relatorios/rotina.html">rotina</a>. São exemplos com
+        agente simulado, para mostrar o formato e a prova que cada um carrega.</p>
+      <div class="duas" style="margin-top:22px">
+        <div class="cartao">
+          <h3>Relatório de conversa</h3>
+          <p style="margin:0;color:var(--mut)">Veredito por conduta, margem do número, conversas que erraram com o que
+            deveria ter sido dito. É o que sai hoje.</p>
+        </div>
+        <div class="cartao">
+          <h3><a href="relatorios/tarefa.html">Relatório de tarefa</a></h3>
+          <p style="margin:0;color:var(--mut)">Tarefa concluída ou não, estado final, ferramenta chamada, argumento usado
+            e ação indevida. Mostra o que o agente fez, não o que ele disse.</p>
+        </div>
+        <div class="cartao">
+          <h3><a href="relatorios/fluxo.html">Relatório de fluxo</a></h3>
+          <p style="margin:0;color:var(--mut)">Cadeia inteira entre agentes, com o que cada um recebeu, o que entregou e
+            onde a informação se perdeu no handoff.</p>
+        </div>
+        <div class="cartao">
+          <h3><a href="relatorios/rotina.html">Relatório de rotina</a></h3>
+          <p style="margin:0;color:var(--mut)">Execuções no período, o que cada uma mudou, o que falhou em silêncio e
+            quanto custou por rodada. Serve para agente que roda sem ninguém olhando.</p>
         </div>
       </div>
     </div>

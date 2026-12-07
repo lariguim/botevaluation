@@ -1,0 +1,29 @@
+:root{--tinta:#0B0F0F;--papel:#F5F5F5;--verde:#39FF14;--cinza:#6B7280;--linha:#E4E6E8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.55}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 40px;border-bottom:1px solid var(--linha)}
+header .marca{font-family:"Roboto Mono",monospace;letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:var(--cinza)}
+header .data{font-family:"Roboto Mono",monospace;font-size:12px;color:var(--cinza)}
+main{max-width:1040px;margin:0 auto;padding:48px 24px 80px}
+.olho{font-family:"Roboto Mono",monospace;text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--cinza);margin:0 0 10px}
+h1{font-family:Orbitron,Inter,sans-serif;font-size:40px;line-height:1.1;margin:0 0 12px;letter-spacing:-.01em}
+.sub{font-size:18px;color:#38403F;max-width:62ch;margin:0 0 32px}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 40px}
+.numeros div{border:1px solid var(--linha);border-radius:14px;padding:18px 20px;background:#fff}
+.numeros b{display:block;font-family:Orbitron,Inter,sans-serif;font-size:30px;line-height:1.1}
+.numeros span{font-size:13px;color:var(--cinza)}
+h2{font-size:20px;margin:36px 0 12px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--linha);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--linha);vertical-align:top;font-size:14px}
+th{font-family:"Roboto Mono",monospace;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--cinza);background:#FAFAFA}
+tr:last-child td{border-bottom:none}
+.selo{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600}
+.selo.ok{background:#E9FBD9;color:#1B5E20}
+.selo.falha{background:#FFE8E6;color:#A3180F}
+ul.acoes{margin:0;padding-left:16px}
+ul.acoes li{font-size:13px;color:#3B4241}
+code{font-family:"Roboto Mono",monospace;font-size:12.5px}
+td.num{white-space:nowrap;font-family:"Roboto Mono",monospace;font-size:13px}
+p{max-width:72ch}
+footer{padding:24px 40px;border-top:1px solid var(--linha);font-family:"Roboto Mono",monospace;font-size:12px;color:var(--cinza)}
+@media(max-width:720px){.numeros{grid-template-columns:1fr}h1{font-size:30px}header,footer{padding:16px 20px}}
