@@ -23,6 +23,7 @@
     <a class="marca" href="/botevaluation/"><img class="simbolo" src="assets/bb-icon.png" alt="Bug and Brain" width="28" height="28"> bug and brain</a>
     <nav class="menu">
       <a href="#como">Como funciona</a>
+      <a href="#camadas">O que é avaliado</a>
       <a href="#problema">O problema</a>
       <a href="#prova">A prova</a>
       <a href="#preco">Preço</a>
@@ -37,8 +38,8 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="olho"><i></i> Para quem tem robô atendendo cliente · v1.0</span>
-        <h1>O seu atendimento automático está errando. Você só descobre quando o cliente reclama.</h1>
+        <span class="olho"><i></i> Avaliação de agentes e sistemas com IA · v1.1</span>
+        <h1>O seu sistema com IA está errando. Você só descobre quando o cliente reclama.</h1>
         <p class="sub">A gente testa o seu robô com 63 conversas de loja escritas para provocar os erros mais comuns, conta quantas ele
           acerta e quantas erra com cara de acerto, e devolve um relatório dizendo o que consertar primeiro.</p>
         <div class="acoes">
@@ -185,6 +186,44 @@ falhas técnicas          <span class="c-bom">0</span></pre>
             </ul>
           </div>
           <div class="tela"><img src="assets/relatorio.png" alt="Relatório com veredito e plano de correção"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="camadas">
+    <div class="wrap">
+      <p class="kicker">O que é avaliado</p>
+      <h2>Agente não é só conversa. A régua também não é.</h2>
+      <p class="lede">A maior parte do mercado avalia texto. Agente erra no que faz: consulta o pedido errado, cancela
+        sem confirmar, inventa status para não travar. Por isso o método tem três camadas, e a prova muda em cada uma.</p>
+      <div class="passos" style="margin-top:26px">
+        <div class="passo">
+          <div>
+            <p class="num">01</p>
+            <h3>Conversa</h3>
+            <p>Entra a mensagem do cliente. O acerto é a conduta na resposta: pedir o dado, não prometer o que não pode,
+              escalar quando o caso é grave.</p>
+            <ul><li>63 conversas sintéticas e 20 casos multi-turno</li><li>Prova: transcrição e conduta esperada</li></ul>
+          </div>
+        </div>
+        <div class="passo">
+          <div>
+            <p class="num">02</p>
+            <h3>Tarefa</h3>
+            <p>Entra um objetivo e um ambiente com ferramentas. O acerto é o estado final correto e o traço de execução:
+              qual ferramenta, com qual argumento, em que ordem.</p>
+            <ul><li>Em construção, entra na versão 1.1 sem custo para quem comprar agora</li><li>Prova: log de ferramenta e estado final</li></ul>
+          </div>
+        </div>
+        <div class="passo">
+          <div>
+            <p class="num">03</p>
+            <h3>Fluxo</h3>
+            <p>Tarefa que passa por dois ou mais agentes. O acerto é concluir sem perder nada na passagem de um para o
+              outro, que é onde o erro costuma desaparecer.</p>
+            <ul><li>Roteiro de medição escrito, para quem já opera time de agentes</li><li>Prova: cadeia inteira, com o que cada um recebeu</li></ul>
+          </div>
         </div>
       </div>
     </div>
@@ -362,7 +401,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
           <ul class="inclui">
             <li>4 volumes, 98 páginas, linguagem de trabalho</li>
             <li>2 módulos práticos: controle de versão e WhatsApp</li>
-            <li>63 conversas de teste prontas</li>
+            <li>63 conversas de teste prontas, mais 20 casos multi-turno</li>\n            <li>Camada de tarefa (agente que executa ação) na versão 1.1, sem custo adicional</li>
             <li>Programa e painel que rodam no seu computador</li>
             <li>Planilhas e calculadora de custo do erro</li>
             <li>Checklist final com 24 itens antes de ligar para cliente</li>
@@ -452,6 +491,17 @@ falhas técnicas          <span class="c-bom">0</span></pre>
           número que atende cliente.</p>
       </details>
       <details>
+        <summary>Serve para agente que executa ação, não só conversa?</summary>
+        <p>É o desenho do método. A versão 1.0 entrega a camada de conversa pronta e a especificação da camada de
+          tarefa. Quem compra agora recebe a camada de tarefa na 1.1 sem pagar de novo.</p>
+      </details>
+      <details>
+        <summary>Você constrói o sistema também?</summary>
+        <p>Sim. Sou desenvolvedora de sistemas e engenheira de dados e IA, com sete anos de produto de dados e IA do
+          requisito à produção. O material é o método de avaliação; a construção de sistema e infraestrutura é serviço
+          separado, sob proposta.</p>
+      </details>
+      <details>
         <summary>Serve para robô de fornecedor?</summary>
         <p>Serve para medir e documentar o que você controla: as instruções, as ferramentas e a regra de passar para
           uma pessoa. O Volume 4 separa o que dá para corrigir do que depende do fornecedor.</p>
@@ -505,6 +555,7 @@ falhas técnicas          <span class="c-bom">0</span></pre>
       <div>
         <h4>Material</h4>
         <ul>
+          <li><a href="#camadas">O que é avaliado</a></li>
           <li><a href="#como">Como funciona</a></li>
           <li><a href="#prova">Relatório de exemplo</a></li>
           <li><a href="#preco">Preço</a></li>
